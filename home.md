@@ -1,4 +1,4 @@
-<!-- --- title: SNAP -->
+# SNAP
 
 - **Overview**
 - **User Guide**
