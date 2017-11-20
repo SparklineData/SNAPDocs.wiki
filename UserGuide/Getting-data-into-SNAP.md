@@ -77,8 +77,8 @@ The final step for defining a Qube is to define the INDEX and choose the columns
 
 ```
 create olap index orders_snap on orders_fact
-**dimension** order_id is nullable nullvalue "0"
-**timestamp dimension** order_date spark timestampformat "YYYYMMDD" is nullable nullvalue "20000101",
+dimension order_id is nullable nullvalue "0"
+timestamp dimension order_date spark timestampformat "YYYYMMDD" is nullable nullvalue "20000101",
 dimension orders_fact.customer_id is nullable nullvalue "0",
 dimension customer_name is nullable nullvalue "NA", 
 dimension customer_country is nullable nullvalue "NA",
@@ -93,7 +93,7 @@ netprice metric order_quantity aggregator  longSum is nullable nullValue "0"
 2. You can choose subset of the columns to be part of the index. 
 ```
 create olap index orders_snap on orders_fact
-**timestamp dimension** order_date spark timestampformat "YYYYMMDD" is nullable nullvalue "20000101",
+timestamp dimension order_date spark timestampformat "YYYYMMDD" is nullable nullvalue "20000101",
 dimension customer_name is nullable nullvalue "NA", 
 dimension customer_country is nullable nullvalue "NA",
 dimension customer_state is nullable nullvalue "NA", 
@@ -134,14 +134,14 @@ In these situations the Qube is updated as follows.
 	3. You may wonder why we are rebuilding the Qube for the entire month even though data has changed only for one day ( 20170909). Since the fact partition and the Qube partition is on month basis we will rebuild the Qube for the month. 
 	4. NOTE: This operation is a few minutes even for 100s of millions of rows and so a rebuild is not an expensive operation. 
 2. Updates to old facts or dimensions 
-		1. When a dimension column changes such as zip code for the customer there are two ways to handle this.
-			1. Type 1 changes
-				1. Updates are made on the dimension table and no history is maintained. 
-				2. If any changes to customer zip code should be reflected in reports for past facts then the index has to be rebuilt
-					1. OR 
-					2. The column should not be part of the index.  ( ::see section on joining Qubes to other tables:: )
+	1. When a dimension column changes such as zip code for the customer there are two ways to handle this.
+		1. Type 1 changes
+			1. Updates are made on the dimension table and no history is maintained. 
+			2. If any changes to customer zip code should be reflected in reports for past facts then the index has to be rebuilt
+				1. OR 
+				2. The column should not be part of the index.  ( ::see section on joining Qubes to other tables:: )
 			2. Normal changes ( Type 2 )
 				1. When a zip code for a customer changes any new facts that come in for that customer will be associated with that zip code and old facts for that customer will be associated with the old zip code. 
 		2. When old facts are updated 
 			1. Sometimes facts are restated. For example in our case if the current month partition is 201709 and if there is an update to old data from 201706 this can be processed by re processing the partition for the Qube as follows 
-			. `insert overwrite OLAP index **orders_snap** **of** **orders_fact** partitions year_month='201706`
+			2 `insert overwrite OLAP index orders_snap of orders_fact partitions year_month='201706`
