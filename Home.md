@@ -5,7 +5,7 @@ Table of Contents
 
    * [Approaching a SNAP project](/SparklineData/SNAPDocs/wiki/Approaching-a-SNAP-project.md#approaching-a-snap-project)
       * [Overview](/SparklineData/SNAPDocs/wiki/Approaching-a-SNAP-project.md#overview)
-      * [Grammar](/SparklineData/SNAPDocs/wiki/Export-Model.md#grammar)
+      * [Grammar](/SparklineData/SNAPDocs/wiki/Export-Model#grammar)
       * [Description](/SparklineData/SNAPDocs/wiki/Export-Model.md#description)
       * [Examples](/SparklineData/SNAPDocs/wiki/Export-Model.md#examples)
 
