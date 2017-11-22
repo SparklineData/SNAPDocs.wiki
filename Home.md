@@ -31,10 +31,7 @@ Table of Contents
       * [Recover segment cache state](/SparklineData/SNAPDocs/wiki/Ref:-RecoverSegmentCacheState)
       * [Segment Query cache metrics](/SparklineData/SNAPDocs/wiki/Ref:Segment-Query-Cache-Metrics)
       * [Segment Query cache](/SparklineData/SNAPDocs/wiki/Ref:Segment-query-cache)
-    * [Export Model Grammar](/SparklineData/SNAPDocs/wiki/Export-Model#grammar)
-    * [Export ModelDescription](/SparklineData/SNAPDocs/wiki/Export-Model#description)
-    * [Export Model Examples](/SparklineData/SNAPDocs/wiki/Export-Model#examples)
-
+    
 ***
 
    * SNAP Configuration
