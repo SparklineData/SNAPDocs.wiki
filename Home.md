@@ -4,7 +4,6 @@ Table of Contents
 =================
 
    * SNAP Concepts
-      * [Introduction](/SparklineData/SNAPDocs/wiki/Guide:---SNAP-Overview)  
       * [What is SNAP](/SparklineData/SNAPDocs/wiki/Guide:Product-Overview)    
       * [Approaching a SNAP project](/SparklineData/SNAPDocs/wiki/Guide:Approaching-a-SNAP-project)
       * [Loading data into SNAP](/SparklineData/SNAPDocs/wiki/Guide:Indexing-Overview)
