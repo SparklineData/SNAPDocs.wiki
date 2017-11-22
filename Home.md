@@ -3,46 +3,42 @@ Welcome to the SNAPDocs wiki!
 Table of Contents
 =================
 
-   * [SNAP User Guide](/SparklineData/SNAPDocs/wiki/Approaching-a-SNAP-project#approaching-a-snap-project)
-      * [Product Overview](/SparklineData/SNAPDocs/wiki/Product-Overview)      
-      * [Approaching a SNAP project](/SparklineData/SNAPDocs/wiki/Approaching-a-SNAP-project#overview)
+   * SNAP Concepts
+      * [Introduction](/SparklineData/SNAPDocs/wiki/Guide:---SNAP-Overview)  
+      * [What is SNAP](/SparklineData/SNAPDocs/wiki/Guide:Product-Overview)    
+      * [Approaching a SNAP project](/SparklineData/SNAPDocs/wiki/Guide:Approaching-a-SNAP-project)
+      * [Loading data into SNAP](/SparklineData/SNAPDocs/wiki/Guide:Indexing-Overview)
+      * [Advanced: Using Metric Binning](/SparklineData/SNAPDocs/wiki/Guide:Understanding-metric-binning)
+      * [Advanced: Using double precision](/SparklineData/SNAPDocs/wiki/Guide:Using-double-precision-datatypes)
+      * [Advanced: Fast Count Distinct](/SparklineData/SNAPDocs/wiki/Guide:-Fast-queries-on-count-distinct)
+   * SNAP Reference
+      * [SNAP File format options](/SparklineData/SNAPDocs/wiki/Ref:-SNAP-File-Format-Options)
+      * [SNAP Create Star Schema](/SparklineData/SNAPDocs/wiki/Ref:CreateStarSchema)
+      * [SNAP Drop Star Schema](/SparklineData/SNAPDocs/wiki/Ref:DropStarSchema)
+      * [SNAP Refresh Star Schema](/SparklineData/SNAPDocs/wiki/Ref:RefreshStarSchema)
+      * [SNAP Create SNAP Index](/SparklineData/SNAPDocs/wiki/Ref:CreateSNAPIndex)
+      * [SNAP Update SNAP Index](/SparklineData/SNAPDocs/wiki/Ref:UpdateSNAPIndex)
+      * [Analyze star schema](/SparklineData/SNAPDocs/wiki/Ref:AnalyzeStarSchema)
+      * [Export Model](/SparklineData/SNAPDocs/wiki/Ref:Export-Model)
+      * [Import Model](/SparklineData/SNAPDocs/wiki/Ref:ImportModel)
+      * Segment cache 
+         * [Segment cache metrics] (/SparklineData/SNAPDocs/wiki/Ref:SNAP-segment-cache-metrics)
+         * [Segment columns](/SparklineData/SNAPDocs/wiki/Ref:ListSegmentColumnInfos)
+         * [Segment cache lifecycle](/SparklineData/SNAPDocs/wiki/Ref:Segment-Cache-lifecycle)
+         * [Recover segment cache state](/SparklineData/SNAPDocs/wiki/Ref:-RecoverSegmentCacheState)
+         * [Segment Query cache metrics](/SparklineData/SNAPDocs/wiki/Ref:Segment-Query-Cache-Metrics)
+         * [Segment Query cache](/SparklineData/SNAPDocs/wiki/Ref:Segment-query-cache)
+      * [Export Model Grammar](/SparklineData/SNAPDocs/wiki/Export-Model#grammar)
+      * [Export ModelDescription](/SparklineData/SNAPDocs/wiki/Export-Model#description)
+      * [Export Model Examples](/SparklineData/SNAPDocs/wiki/Export-Model#examples)
+   * SNAP Configuration
+      * [SNAP Metrics](/SparklineData/SNAPDocs/wiki/Conf:SNAP-Metrics)
+      * [SNAP Configuration parameters](/SparklineData/SNAPDocs/wiki/Config:-SNAP-configuration-parameters)
+      * [SNAP with Kerberos/JDBC](/SparklineData/SNAPDocs/wiki/Config:Kerberos-and-jdbc-connections)
+      * [Spark Fair Scheduler](/SparklineData/SNAPDocs/wiki/Config:fair-scheduler-xml)
+   * Examples
+      * [Loading data into SNAP](/SparklineData/SNAPDocs/wiki/Example:-Indexing-a-sales-dataset)
+      * [ODBC Setup](/SparklineData/SNAPDocs/wiki/Example:ODBC-setup)
+   * Performance 
+      * [Tuning SNAP load](/SparklineData/SNAPDocs/wiki/Perf:Index-process-tuning)
       
-      * [Grammar](/SparklineData/SNAPDocs/wiki/Export-Model#grammar)
-      * [Description](/SparklineData/SNAPDocs/wiki/Export-Model#description)
-      * [Examples](/SparklineData/SNAPDocs/wiki/Export-Model#examples)
-
-   * [Connecting to SNAP](/SparklineData/SNAPDocs/wiki/Getting-data-into-SNAP#connecting-to-snap)
-      * [Defining external table to your datasets](/SparklineData/SNAPDocs/wiki/Getting-data-into-SNAP#defining-external-table-to-your-datasets)
-      * [Creating star schemas](/SparklineData/SNAPDocs/wiki/Getting-data-into-SNAP#creating-star-schemas)
-      * [Creating an OLAP Index](/SparklineData/SNAPDocs/wiki/Getting-data-into-SNAP#creating-an-olap-index)
-      * [Populating the Qube.](/SparklineData/SNAPDocs/wiki/Getting-data-into-SNAP#populating-the-qube)
-
-   * [Launch SNAP on EC2 from GitLab](/SparklineData/SNAPDocs/wiki/Launching-EC2-cluster-from-GitLab#launch-snap-on-ec2-from-gitlab)
-      * [Launch the desired cluster from a specified commit](/SparklineData/SNAPDocs/wiki/Launching-EC2-cluster-from-GitLab#launch-the-desired-cluster-from-a-specified-commit)
-      * [What this will do:](/SparklineData/SNAPDocs/wiki/Launching-EC2-cluster-from-GitLab#what-this-will-do)
-      * [Access the cluster remotely](/SparklineData/SNAPDocs/wiki/Launching-EC2-cluster-from-GitLab#access-the-cluster-remotely)
-         * [1.  Go to the AWS EC2 console:](/SparklineData/SNAPDocs/wiki/Launching-EC2-cluster-from-GitLab#1--go-to-the-aws-ec2-console)
-         * [2.  See the EC2 instances you just created:](/SparklineData/SNAPDocs/wiki/Launching-EC2-cluster-from-GitLab#2--see-the-ec2-instances-you-just-created)
-         * [3.  Go to the flintrock security-group](/SparklineData/SNAPDocs/wiki/Launching-EC2-cluster-from-GitLab#3--go-to-the-flintrock-security-group)
-         * [4.  Add a new rule for your IP address](/SparklineData/SNAPDocs/wiki/Launching-EC2-cluster-from-GitLab#4--add-a-new-rule-for-your-ip-address)
-         * [5.  You can now access the cluster!](/SparklineData/SNAPDocs/wiki/Launching-EC2-cluster-from-GitLab#5--you-can-now-access-the-cluster)
-         * [6.  Destroy the cluster](/SparklineData/SNAPDocs/wiki/Launching-EC2-cluster-from-GitLab#6--destroy-the-cluster)
-      * [Limitations and Issues:](/SparklineData/SNAPDocs/wiki/Launching-EC2-cluster-from-GitLab#limitations-and-issues)
-      * [How this works:](/SparklineData/SNAPDocs/wiki/Launching-EC2-cluster-from-GitLab#how-this-works)
-
-
-   * [This notebook is based on sample data to illustrate metric binning](/SparklineData/SNAPDocs/wiki/Understanding-metric-binning#this-notebook-is-based-on-sample-data-to-illustrate-metric-binning)
-      * [Connect to SNAP](/SparklineData/SNAPDocs/wiki/Understanding-metric-binning#connect-to-snap)
-      * [Defining Bins when creating the SNAP Qube](/SparklineData/SNAPDocs/wiki/Understanding-metric-binning#defining-bins-when-creating-the-snap-qube)
-         * [First lets refresh our memory on how metrics are defined in a standard Qube](/SparklineData/SNAPDocs/wiki/Understanding-metric-binning#first-lets-refresh-our-memory-on-how-metrics-are-defined-in-a-standard-qube)
-         * [Next lets see how we define bins](/SparklineData/SNAPDocs/wiki/Understanding-metric-binning#next-lets-see-how-we-define-bins)
-                  * [Structure of Bins](/SparklineData/SNAPDocs/wiki/Understanding-metric-binning#structure-of-bins)
-               * [ Dimensions as binned metric ](/SparklineData/SNAPDocs/wiki/Understanding-metric-binning#-dimensions-as-binned-metric-)
-               * [ Measures as binned metric ](/SparklineData/SNAPDocs/wiki/Understanding-metric-binning#-measures-as-binned-metric-)
-            * [ Putting it all together ](/SparklineData/SNAPDocs/wiki/Understanding-metric-binning#-putting-it-all-together-)
-      * [The full OLAP Index command with Binning](/SparklineData/SNAPDocs/wiki/Understanding-metric-binning#the-full-olap-index-command-with-binning)
-
-   * [ivy](/SparklineData/SNAPDocs/wiki/useful-aliases#ivy)
-   * [snap](/SparklineData/SNAPDocs/wiki/useful-aliases#snap)
-
-Table of Contents created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
