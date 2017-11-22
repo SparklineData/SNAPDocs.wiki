@@ -9,7 +9,9 @@ SNAP is a product intended for slice and dice analysis /OLAP style analysis on v
 It can be used as a replacement for traditional OLAP cubes to overcome issues with scale and performance
 SNAP can be an alternative to tools like Hive, Impala as well as Analytic databases like Greenplum, Vertica , Redshift etc.
 SNAP can be used as an alternative to building extracts ( Tableau extracts, or custom extracts of data for performance)
-SNAP can be used when you want fast query performance without Aggregating the data
+SNAP can be used when you want fast query performance without pre-aggregating the data. 
+SNAP is Spark native. This means all SNAP can be used for any Spark analysis workloads including machine learning. 
+SNAP works well with Notebook style data analysis using Jupyter, nteract and more combining SQL with Python. 
 
 ## What is not intended for?
 
