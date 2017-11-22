@@ -3,8 +3,10 @@ Welcome to the SNAPDocs wiki!
 Table of Contents
 =================
 
-   * [Approaching a SNAP project](/SparklineData/SNAPDocs/wiki/Approaching-a-SNAP-project#approaching-a-snap-project)
-      * [Overview](/SparklineData/SNAPDocs/wiki/Approaching-a-SNAP-project#overview)
+   * [SNAP User Guide](/SparklineData/SNAPDocs/wiki/Approaching-a-SNAP-project#approaching-a-snap-project)
+      * [Product Overview](/SparklineData/SNAPDocs/wiki/Product-Overview)      
+      * [Approaching a SNAP project](/SparklineData/SNAPDocs/wiki/Approaching-a-SNAP-project#overview)
+      
       * [Grammar](/SparklineData/SNAPDocs/wiki/Export-Model#grammar)
       * [Description](/SparklineData/SNAPDocs/wiki/Export-Model#description)
       * [Examples](/SparklineData/SNAPDocs/wiki/Export-Model#examples)
