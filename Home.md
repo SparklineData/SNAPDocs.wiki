@@ -24,16 +24,16 @@ Table of Contents
       * [Analyze star schema](/SparklineData/SNAPDocs/wiki/Ref:AnalyzeStarSchema)
       * [Export Model](/SparklineData/SNAPDocs/wiki/Ref:Export-Model)
       * [Import Model](/SparklineData/SNAPDocs/wiki/Ref:ImportModel)
-      * Segment cache.  
-         * [Segment cache metrics] (/SparklineData/SNAPDocs/wiki/Ref:SNAP-segment-cache-metrics)
-         * [Segment columns](/SparklineData/SNAPDocs/wiki/Ref:ListSegmentColumnInfos)
-         * [Segment cache lifecycle](/SparklineData/SNAPDocs/wiki/Ref:Segment-Cache-lifecycle)
-         * [Recover segment cache state](/SparklineData/SNAPDocs/wiki/Ref:-RecoverSegmentCacheState)
-         * [Segment Query cache metrics](/SparklineData/SNAPDocs/wiki/Ref:Segment-Query-Cache-Metrics)
-         * [Segment Query cache](/SparklineData/SNAPDocs/wiki/Ref:Segment-query-cache)
-      * [Export Model Grammar](/SparklineData/SNAPDocs/wiki/Export-Model#grammar)
-      * [Export ModelDescription](/SparklineData/SNAPDocs/wiki/Export-Model#description)
-      * [Export Model Examples](/SparklineData/SNAPDocs/wiki/Export-Model#examples)
+    * Segment cache.  
+       * [Segment cache metrics] (/SparklineData/SNAPDocs/wiki/Ref:SNAP-segment-cache-metrics)
+       * [Segment columns](/SparklineData/SNAPDocs/wiki/Ref:ListSegmentColumnInfos)
+       * [Segment cache lifecycle](/SparklineData/SNAPDocs/wiki/Ref:Segment-Cache-lifecycle)
+       * [Recover segment cache state](/SparklineData/SNAPDocs/wiki/Ref:-RecoverSegmentCacheState)
+       * [Segment Query cache metrics](/SparklineData/SNAPDocs/wiki/Ref:Segment-Query-Cache-Metrics)
+       * [Segment Query cache](/SparklineData/SNAPDocs/wiki/Ref:Segment-query-cache)
+    * [Export Model Grammar](/SparklineData/SNAPDocs/wiki/Export-Model#grammar)
+    * [Export ModelDescription](/SparklineData/SNAPDocs/wiki/Export-Model#description)
+    * [Export Model Examples](/SparklineData/SNAPDocs/wiki/Export-Model#examples)
 
 ***
 
