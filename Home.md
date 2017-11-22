@@ -10,6 +10,7 @@ Table of Contents
       * [Advanced: Using Metric Binning](/SparklineData/SNAPDocs/wiki/Guide:Understanding-metric-binning)
       * [Advanced: Using double precision](/SparklineData/SNAPDocs/wiki/Guide:Using-double-precision-datatypes)
       * [Advanced: Fast Count Distinct](/SparklineData/SNAPDocs/wiki/Guide:-Fast-queries-on-count-distinct)
+      * [FAQ](/SparklineData/SNAPDocs/wiki/FAQ:-SNAP)
 
 ***
 
