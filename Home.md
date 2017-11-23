@@ -43,7 +43,7 @@ Table of Contents
 ***
 
    * Examples
-      * [Loading data into SNAP](/SparklineData/SNAPDocs/wiki/Example:-Indexing-a-sales-dataset)
+      * [Sample dataset from AWS tickit to SNAP](/SparklineData/SNAPDocs/blob/master/redshift.ipynb)
       * [ODBC Setup](/SparklineData/SNAPDocs/wiki/Example:ODBC-setup)
 
 ***
