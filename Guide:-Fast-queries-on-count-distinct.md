@@ -22,7 +22,7 @@ A typical starting point is to set up a **SNAP Index** partitioned by year, and 
 
 But the above query was taking several seconds to perform. 
 
-**First of all, you need to understand the reason for is this?**
+**What is happening behind the scenes?**
 
 - A `count distinct` is computed as a 2-level aggregation, with the first level doing a distinct at the column grain, so in our e.g. the inner aggregation is a `distinct dist_id, account_id`. The second level aggregation is a count on the count distinct column.
 - The `distinct` query's performance and output size is highly dependent on the `number-of-distinct`(ndv) values of the `distinct` expression; in our case the number of distinct combinations of `dist_id, account_id` was over `2 million`
