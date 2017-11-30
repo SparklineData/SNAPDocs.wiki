@@ -1,4 +1,4 @@
-As described here this is what we encountered in *Constellation Brands*, but the technique is generic.
+As described here this is what we encountered in *working with a customer*, but the technique is generic.
 
 Consider a *Fact Source* with multiple *id* columns, wlog say `dist_id, account_id, eff_id, simp_id`. Also assume the dataset is for multiple years and there is a `year` column to identify the year of the fact. The dataset has many more dimensions and metrics, but for this use case we can ignore those details.
 
