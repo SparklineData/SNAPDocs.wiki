@@ -44,7 +44,7 @@ So we partitioned the dataset by acct_id into `100` segments. The expression use
 - the smaller query output sizes at the segment level means these are more amiable to query caching.
 
 
-> Note, this is a simplification of the CBrands use-case
-> CBrands query involved 3 count-distincts in 1 query
+> Note, this is a simplification of the customer use-case
+> The query involved 3 count-distinct in 1 query
 > but the ids were all correlated to the technique worked by partition on the 
 > highest cardinality id column
