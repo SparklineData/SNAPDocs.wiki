@@ -30,7 +30,7 @@ SNAP plugs into these tools using the Spark SQL connectors. SNAP is also optimiz
 ## Tableau, Qlik, Spotfire, Domo - All these BI tools say they have in-memory fast engines. How are you different?
 Tableau has extracts and others have in-memory engines. But when operating on Big Data, these engines fall short. SNAP is a distributed scale-out compute platform built on Apache Spark. These tools were designed to work with summarized datasets extracted and organized in SQL server, MY SQL or Postgres. They do not work well when enterprise data resides in data lakes on S3 or HDFS. Their in-memory layers are restricted to single nodes and do not scale out.
 ## How is this different from other indexing technologies like Druid?
-[image:DC5EE6B6-5DF6-4A93-A624-290F921FE697-69180-000149B614FCF694/SparklineSNAP BI landscape.012.jpeg]
+[SNAP Vs Druid](https://github.com/SparklineData/SNAPDocs/blob/master/SNAP%20Druid.pdf)
 Pls see comparison chart
 
 ## Why can’t I do the same with Elastic Search or Splunk or Thoughtspot?
