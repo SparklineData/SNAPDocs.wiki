@@ -39,6 +39,8 @@ qualifiedCol : ident opt("." ident) ~ opt("." ident)
 Use *analyze* command to profile the columns in the Tables involved in the Star Schema.
 This command computes the `distinct_count, count, percentMissing and percentUnique` values for each column.
 
+> **Note:** The `analyze star schema` statement is only supported for tables that do not already have a star schema defined.
+
 ###Checks
 - Validates table and column existence
 - All Table Keys are specified or can be inferred
