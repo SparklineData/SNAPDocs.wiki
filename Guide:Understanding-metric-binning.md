@@ -4,7 +4,7 @@
 ## Connect to SNAP
 
 
-```python
+```sql
 %load_ext sql
 ```
 
@@ -26,7 +26,7 @@ hive://ec2-34-204-193-242.compute-1.amazonaws.com:10000/default?auth=NOSASL
 ### First lets refresh our memory on how metrics are defined in a standard Qube
 
 
-```python
+```sql
 create olap index ssb_star_index_p10 on lineorder_sp_10
 timestamp dimension lo_orderdate spark timestampformat "YYYYMMDD"
 dimension p_name is nullable nullValue "NA"
@@ -52,7 +52,8 @@ metric lo_tax aggregator doubleSum is nullable nullValue "0.0"
 field can be defined as dimension but for illustration purposes we have defined this as a binned metric. 
 In this case we have defined "explicit bins by bucketing the 50 values in 4 buckets [ 0-10, 11-25, 26-40, 41- ]
 </p>
-<p>
+
+```sql
 {
     "jsonClass": "IndexMetricInfo",
     "column": "p_size",
@@ -69,7 +70,8 @@ In this case we have defined "explicit bins by bucketing the 50 values in 4 buck
       ]
     }
   }
- </p>
+```
+
 <h5> Measures as binned metric </h5>
 <p> Now lets us look at a typical measure, in this case ExtendedPrice as defined by the field lo_extendedprice. First we want to see the range of values for this field in the original dataset. 
 We can do that using the following command in SNAP 
@@ -79,7 +81,8 @@ We can do that using the following command in SNAP
 
 We then take the min and max and plug into the JSON as follows
 
-<p>  {
+```sql
+{
     "jsonClass": "IndexMetricInfo",
     "column": "lo_extendedprice",
     "isNullable": true,
@@ -92,12 +95,12 @@ We then take the min and max and plug into the JSON as follows
       "numBins": 5
     }
   }
- </p>
+```
 
 <h4> Putting it all together </h4>
 <p> Now that we know the structure of defining the metric bins we can put them all together as comma separated JSONs as in the next cell. We can then plug this in to the "options" section of the CREATE OLAP INDEX COMMAND where instead of explicitly specifying the metrics as before, they will be structured as a JSON we defined in an option names indexFieldInfo</p>
 
-<p>
+```sql
 CREATE OLAP INDEX .......
 ...
 options (path "s3a://snap-samples/ssb10/snap/",  
@@ -107,7 +110,7 @@ options (path "s3a://snap-samples/ssb10/snap/",
          indexFieldInfos '[{"jsonClass":"IndexMetricInfo","column":"p_size","isNullable":true,"nullValue":"-1","aggregator":"LongSumAggregator","extractInfo":{"jsonClass":"LongExplicitBinsMetricInfo","startValues":[0,10,25,40]}},{"jsonClass":"IndexMetricInfo","column":"lo_revenue","isNullable":true,"nullValue":"-1","aggregator":"LongSumAggregator","extractInfo":{"jsonClass":"LongNumBinsMetricInfo","minValue":0,"maxValue":1000000,"numBins":10}},{"jsonClass":"IndexMetricInfo","column":"lo_supplycost","isNullable":true,"nullValue":"0","aggregator":"LongSumAggregator","extractInfo":{"jsonClass":"LongNumBinsMetricInfo","minValue":0,"maxValue":200000,"numBins":10}},{"jsonClass":"IndexMetricInfo","column":"lo_discount","isNullable":true,"nullValue":"0.0","aggregator":"DoubleSumAggregator","extractInfo":{"jsonClass":"DoubleNumBinsMetricInfo","minValue":0,"maxValue":150000,"numBins":5}},{"jsonClass":"IndexMetricInfo","column":"lo_ordtotalprice","isNullable":true,"nullValue":"0.0","aggregator":"DoubleSumAggregator","extractInfo":{"jsonClass":"DoubleNumBinsMetricInfo","minValue":0,"maxValue":150000,"numBins":5}},{"jsonClass":"IndexMetricInfo","column":"lo_extendedprice","isNullable":true,"nullValue":"0.0","aggregator":"DoubleSumAggregator","extractInfo":{"jsonClass":"DoubleNumBinsMetricInfo","minValue":0,"maxValue":150000,"numBins":5}},{"jsonClass":"IndexMetricInfo","column":"lo_tax","isNullable":true,"nullValue":"0.0","aggregator":"DoubleSumAggregator","extractInfo":{"jsonClass":"DoubleNumBinsMetricInfo","minValue":0,"maxValue":150000,"numBins":5}},{"jsonClass":"IndexMetricInfo","column":"lo_quantity","isNullable":true,"nullValue":"0.0","aggregator":"DoubleSumAggregator","extractInfo":{"jsonClass":"DoubleNumBinsMetricInfo","minValue":0,"maxValue":150000,"numBins":5}}]',
         rowflushboundary "50000")
 
-</p>
+```
 
 
 ```python
