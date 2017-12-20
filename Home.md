@@ -24,6 +24,7 @@ Table of Contents
       * [Analyze star schema](/SparklineData/SNAPDocs/wiki/Ref:AnalyzeStarSchema)
       * [Export Model](/SparklineData/SNAPDocs/wiki/Ref:Export-Model)
       * [Import Model](/SparklineData/SNAPDocs/wiki/Ref:ImportModel)
+      * [Segment cache report](/SparklineData/SNAPDocs/wiki/Ref:SNAP segment cache report)
    * Segment cache.  
       * [Segment cache metrics](/SparklineData/SNAPDocs/wiki/Ref:SNAP-segment-cache-metrics)
       * [Segment columns](/SparklineData/SNAPDocs/wiki/Ref:ListSegmentColumnInfos)
