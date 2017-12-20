@@ -14,6 +14,7 @@ Table of Contents
 
 ***
    * SNAP Install
+      * [Getting Started](/SparklineData/SNAPDocs/wiki/Install:Getting-Started)
       * [SNAP Installer](/SparklineData/SNAPDocs/wiki/Install:SNAP-installer)
 ***
 
