@@ -1,0 +1,88 @@
+Getting the SNAP installer
+
+A. Request the latest installer from a SNAP team member
+
+or
+
+B. Directly download from SparklineData.com website (coming soon)
+
+
+Installing SNAP
+
+A SNAP installation consists of a directory that is similar to the Spark directory structure.  The most important parts of the installation are the SNAP jar (snap-assembly-<snap-version>-SNAPSHOT.jar) and the SNAP properties file (sparkline.properties).  These will be created by running the SNAP installer (snap_installer.sh)
+
+Check the Installing SNAP page to understand
+how SNAP is installed.
+
+
+Quick Start
+
+A. Get started right away by following along with the Getting Started
+
+Or 
+
+B. Use Docker to try SNAP (for non-production usage) by follow the Getting Started Using Docker.
+
+
+Connecting to SNAP
+
+
+Standard clients:
+
+To connect to SNAP Server:
+
+
+ via Beeline: Use this connection string: jdbc:hive2://<hostname>:10000/default;auth=noSasl "a" "";
+
+ via JDBC: (comming soon)
+ via ODBC: (comming soon)
+
+
+
+Using  Python:
+
+To connect with Python, SNAP Server must be started with a special environment variable
+
+export HIVECONF_ARGS="--hiveconf hive.server2.authentication=NOSASL"
+snap-tool start
+Use PyHive and Pandas modules to query the SNAP Server as DataFrames.
+
+from pyhive import hive
+import pandas as pd
+c = hive.Connection(host="0.0.0.0",port=10000,auth='NOSASL')
+df = pd.read_sql('describe sales_demo_source',c)
+
+Configuring SNAP parameters
+
+SNAP is configured via a configuration file $SNAP_HOME/conf/sparkline.properties.  This file similar to the
+Spark properties file but with additional parameters for SNAP.
+
+Configuration and tunning is an important topic that will be documented elsewhere (comming soon). For now,
+the SNAP team will help you edit this file to fit your environment.
+
+To change the configuration, you must:
+
+
+ Stop the SNAP Server
+ Edit the sparkline.properties file
+ Start the SNAP Server
+
+
+
+Updating the SNAP jar
+
+Updating SNAP requires only having the latest JAR (snap-assembly-<snap-version>-SNAPSHOT.jar) in $SNAP_HOME/jars.
+
+To update the SNAP installation with the latest version of SNAP:
+
+
+ Stop the SNAP Server if it is already running
+ Download the latest SNAP installer.
+ Install the new SNAP into a temporary directory: snap_installer.sh --target /tmp/temporary_snap
+
+ Copy the contents of the jars directory to the existing $SNAP_HOME/jars: cp /tmp/temporary_snap/jars/* $SNAP_HOME/jars
+
+ Start the SNAP Server
+
+
+NOTE: The SNAP Server is a thin wrapper on the Apache Spark startThriftServer which is based on Hive Thrift server.
