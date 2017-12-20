@@ -39,7 +39,7 @@ Table of Contents
       * [SNAP Configuration parameters](/SparklineData/SNAPDocs/wiki/Config:-SNAP-configuration-parameters)
       * [SNAP with Kerberos/JDBC](/SparklineData/SNAPDocs/wiki/Config:Kerberos-and-jdbc-connections)
       * [Spark Fair Scheduler](/SparklineData/SNAPDocs/wiki/Config:fair-scheduler-xml)
-      * [SNAP Jar version] (/SparklineData/SNAPDocs/wiki/Config:snap-jar-version)
+      * [SNAP Jar version](/SparklineData/SNAPDocs/wiki/Config:snap-jar-version)
 
 ***
 
