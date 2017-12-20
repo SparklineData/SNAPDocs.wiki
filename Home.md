@@ -13,6 +13,9 @@ Table of Contents
       * [FAQ](/SparklineData/SNAPDocs/wiki/FAQ:-SNAP)
 
 ***
+   * SNAP Install
+      * [SNAP Installer](/SparklineData/SNAPDocs/wiki/Install:SNAP-installer)
+***
 
    * SNAP Reference
       * [SNAP File format options](/SparklineData/SNAPDocs/wiki/Ref:-SNAP-File-Format-Options)
