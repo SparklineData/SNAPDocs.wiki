@@ -36,7 +36,7 @@ Table of Contents
       * [Segment Query cache metrics](/SparklineData/SNAPDocs/wiki/Ref:Segment-Query-Cache-Metrics)
       * [Segment Query cache](/SparklineData/SNAPDocs/wiki/Ref:Segment-query-cache)
       * [SNAP Version](/SparklineData/SNAPDocs/wiki/SNAP-Version)
-      *[Invalidate Session Metadata Cache](/SparklineData/SNAPDocs/wiki/Invalidate-Session-Metadata-Cache)
+      * [Invalidate Session Metadata Cache](/SparklineData/SNAPDocs/wiki/Invalidate-Session-Metadata-Cache)
 ***
 
    * SNAP Configuration
