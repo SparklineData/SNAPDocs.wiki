@@ -16,7 +16,7 @@
 | indexing.memory.percore | 1gb | Heap Space to Use for Indexing. Number of Concurrent Indexing Merge operations "is restricted such that the total memory needed doesn't exceed this value \* the number of spark cores | ByteUnit.MiB |
 | spark.sparklinedata.use.snapwritercontainer | true | replace dynamiccontainerwriter with snapwritercontainer; for snap generated insert plans sorting of data in the dynamicwriter is not need, as this is done by Repartition/repartitionExpression operators added to the Plan. Only turn this off if you are directly writing to the SNAP Index. |  |
 | spark.sparklinedata.indexing.default.rowbatch.memory | 200mb | If the memory footprint for a rowbatch cannot be inferred, than this value is used. | ByteUnit.MiB |
-
+|spark.sparklinedata.cache.metadata|false|Enable Caching Metadata at the Session Level. Requires thriftserver restart. Use with caution see [Invalidate Session Metadata Cache](/SparklineData/SNAPDocs/wiki/Invalidate-Session-Metadata-Cache) for details| |
 
 
 
