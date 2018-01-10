@@ -35,7 +35,7 @@ Table of Contents
       * [Recover segment cache state](/SparklineData/SNAPDocs/wiki/Ref:-RecoverSegmentCacheState)
       * [Segment Query cache metrics](/SparklineData/SNAPDocs/wiki/Ref:Segment-Query-Cache-Metrics)
       * [Segment Query cache](/SparklineData/SNAPDocs/wiki/Ref:Segment-query-cache)
-    
+      * [SNAP Version](/SparklineData/SNAPDocs/wiki/SNAP-Version)
 ***
 
    * SNAP Configuration
