@@ -25,7 +25,7 @@ Table of Contents
       * [SNAP Drop Star Schema](/SparklineData/SNAPDocs/wiki/Ref:DropStarSchema)
       * [SNAP Refresh Star Schema](/SparklineData/SNAPDocs/wiki/Ref:RefreshStarSchema)
       * [SNAP Create SNAP Index](/SparklineData/SNAPDocs/wiki/Ref:CreateSNAPIndex)
-      * [SNAP Update SNAP Index](/SparklineData/SNAPDocs/wiki/Ref:UpdateSNAPIndex)
+      * [SNAP Update SNAP Index](/SparklineData/SNAPDocs/wiki/Update-SNAP-Index)
       * [Analyze star schema](/SparklineData/SNAPDocs/wiki/Ref:AnalyzeStarSchema)
       * [Export Model](/SparklineData/SNAPDocs/wiki/Ref:Export-Model)
       * [Import Model](/SparklineData/SNAPDocs/wiki/Ref:ImportModel)
