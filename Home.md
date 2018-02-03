@@ -21,6 +21,7 @@ Table of Contents
    * SNAP Reference
       * [SNAP File format options](/SparklineData/SNAPDocs/wiki/Ref:-SNAP-File-Format-Options)
       * [SNAP Create Star Schema](/SparklineData/SNAPDocs/wiki/Create-Star-Schema)
+      * [SNAP Analyze Star Schema](/SparklineData/SNAPDocs/wiki/Analyze-Star-Schema)
       * [SNAP Drop Star Schema](/SparklineData/SNAPDocs/wiki/Ref:DropStarSchema)
       * [SNAP Refresh Star Schema](/SparklineData/SNAPDocs/wiki/Ref:RefreshStarSchema)
       * [SNAP Create SNAP Index](/SparklineData/SNAPDocs/wiki/Ref:CreateSNAPIndex)
