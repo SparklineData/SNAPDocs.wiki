@@ -19,27 +19,36 @@ Table of Contents
 ## SNAP Reference
 * [SNAP File format options](/SparklineData/SNAPDocs/wiki/Ref:-SNAP-File-Format-Options)
 ### Star Schema Commands
-* [SNAP Create Star Schema](/SparklineData/SNAPDocs/wiki/Create-Star-Schema)
-* [SNAP Analyze Star Schema](/SparklineData/SNAPDocs/wiki/Analyze-Star-Schema)
-* [SNAP Drop Star Schema](/SparklineData/SNAPDocs/wiki/Ref:DropStarSchema)
-* [SNAP Refresh Star Schema](/SparklineData/SNAPDocs/wiki/Ref:RefreshStarSchema)
+* [Create Star Schema](/SparklineData/SNAPDocs/wiki/Create-Star-Schema)
+* [Analyze Star Schema](/SparklineData/SNAPDocs/wiki/Analyze-Star-Schema)
+* [Drop Star Schema](/SparklineData/SNAPDocs/wiki/Ref:DropStarSchema)
+* [Refresh Star Schema](/SparklineData/SNAPDocs/wiki/Ref:RefreshStarSchema)
 ### SNAP Index Commands
-* [SNAP Create SNAP Index](/SparklineData/SNAPDocs/wiki/Ref:CreateSNAPIndex)
-* [SNAP Update SNAP Index](/SparklineData/SNAPDocs/wiki/Update-SNAP-Index)
-* [Analyze star schema](/SparklineData/SNAPDocs/wiki/Ref:AnalyzeStarSchema)
+* [Create SNAP Index](/SparklineData/SNAPDocs/wiki/Ref:CreateSNAPIndex)
+* [Insert SNAP Index](/SparklineData/SNAPDocs/wiki/Insert-SNAP-Index)
+* [Update SNAP Index](/SparklineData/SNAPDocs/wiki/Update-SNAP-Index)
+* [Alter SNAP Index](/SparklineData/SNAPDocs/wiki/Alter-SNAP-Index)
+* [Drop SNAP Index](/SparklineData/SNAPDocs/wiki/Drop-SNAP-Index)
+* [Describe SNAP Index](/SparklineData/SNAPDocs/wiki/Describe-SNAP-Index)
+### SNAP Index Segment Commands
+* [Clear SNAP Segments](/SparklineData/SNAPDocs/wiki/Clear-SNAP-Segments)
+* [Show SNAP Segment Statistics](/SparklineData/SNAPDocs/wiki/Show-SNAP-Segments-Statistics)
+* [Recover SNAP Segments cache state](/SparklineData/SNAPDocs/wiki/Ref:-RecoverSegmentCacheState)
 ### SNAP Model Commands
 * [Export Model](/SparklineData/SNAPDocs/wiki/Ref:Export-Model)
 * [Import Model](/SparklineData/SNAPDocs/wiki/Ref:ImportModel)
-### Misc
+### Misc Commands
+* [Analyze Table](/SparklineData/SNAPDocs/wiki/Analyze-Table)
+* [SNAP Version](/SparklineData/SNAPDocs/wiki/SNAP-Version)
+* [Invalidate Session Metadata Cache](/SparklineData/SNAPDocs/wiki/Invalidate-Session-Metadata-Cache)
+### Segment Cache
 * [Segment cache report]("/SparklineData/SNAPDocs/wiki/Ref:SNAP-segment-cache-report) 
 * [Segment cache metrics](/SparklineData/SNAPDocs/wiki/Ref:SNAP-segment-cache-metrics)
 * [Segment columns](/SparklineData/SNAPDocs/wiki/Ref:ListSegmentColumnInfos)
 * [Segment cache lifecycle](/SparklineData/SNAPDocs/wiki/Segment-Cache-Lifecycle)
-* [Recover segment cache state](/SparklineData/SNAPDocs/wiki/Ref:-RecoverSegmentCacheState)
+### Query Cache
 * [Segment Query cache metrics](/SparklineData/SNAPDocs/wiki/Ref:Segment-Query-Cache-Metrics)
 * [Segment Query cache](/SparklineData/SNAPDocs/wiki/Ref:Segment-query-cache)
-* [SNAP Version](/SparklineData/SNAPDocs/wiki/SNAP-Version)
-* [Invalidate Session Metadata Cache](/SparklineData/SNAPDocs/wiki/Invalidate-Session-Metadata-Cache)
 ***
 ## SNAP Configuration
 * [SNAP Metrics](/SparklineData/SNAPDocs/wiki/Conf:SNAP-Metrics)
