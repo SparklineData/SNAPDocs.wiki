@@ -41,6 +41,9 @@ Table of Contents
 * [Analyze Table](/SparklineData/SNAPDocs/wiki/Analyze-Table)
 * [SNAP Version](/SparklineData/SNAPDocs/wiki/SNAP-Version)
 * [Invalidate Session Metadata Cache](/SparklineData/SNAPDocs/wiki/Invalidate-Session-Metadata-Cache)
+### Runtime Views
+* [Segment Cache View](/SparklineData/SNAPDocs/wiki/Segment-Cache-View)
+* [SegmentCacheManager View](/SparklineData/SNAPDocs/wiki/SegmentCacheManager-View)
 ### Segment Cache
 * [Segment cache report]("/SparklineData/SNAPDocs/wiki/Ref:SNAP-segment-cache-report) 
 * [Segment cache metrics](/SparklineData/SNAPDocs/wiki/Ref:SNAP-segment-cache-metrics)
