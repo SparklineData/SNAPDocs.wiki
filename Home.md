@@ -31,7 +31,7 @@ Table of Contents
       * [Segment cache report]("/SparklineData/SNAPDocs/wiki/Ref:SNAP-segment-cache-report) 
       * [Segment cache metrics](/SparklineData/SNAPDocs/wiki/Ref:SNAP-segment-cache-metrics)
       * [Segment columns](/SparklineData/SNAPDocs/wiki/Ref:ListSegmentColumnInfos)
-      * [Segment cache lifecycle](/SparklineData/SNAPDocs/wiki/Ref:Segment-Cache-lifecycle)
+      * [Segment cache lifecycle](/SparklineData/SNAPDocs/wiki/Segment-Cache-Lifecycle)
       * [Recover segment cache state](/SparklineData/SNAPDocs/wiki/Ref:-RecoverSegmentCacheState)
       * [Segment Query cache metrics](/SparklineData/SNAPDocs/wiki/Ref:Segment-Query-Cache-Metrics)
       * [Segment Query cache](/SparklineData/SNAPDocs/wiki/Ref:Segment-query-cache)
