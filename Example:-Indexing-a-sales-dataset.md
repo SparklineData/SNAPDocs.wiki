@@ -176,8 +176,7 @@ insert olap index sales_fact_index  of sales_fact
 insert overwrite olap index sales_fact_index  of sales_fact
    partitions shipYear="2016"
 ;
-```
 
-[Related](https://github.com/SparklineData/SNAPDocs/wiki/Quick-Intro-to-getting-data-in-SNAP)
 
+[[Related](https://github.com/SparklineData/SNAPDocs/wiki/Quick-Intro-to-getting-data-in-SNAP)]
 
