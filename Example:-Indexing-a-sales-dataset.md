@@ -23,7 +23,7 @@ CREATE TABLE if not exists sales_fact(
 
       ship_year string, ship_month string
 )
-USING com.databricks.spark.csv
+USING csv
 OPTIONS (path "sales_fact",
          header "false", 
          delimiter "|"
@@ -138,13 +138,7 @@ Given these estimates, we configure an Indexing Job like this:
 * this is set as the parallelism of the job.
 * before the Indexing creation Stage\(the last stage\) in the Job the data is redistributed based on the partition columns of the Index, and is ordered by them and the timestamp column of the Index\(if the Index has a timestamp\). This ensures an Indexing Task handles only a few\(ideally 1\) segment creation. The ordering ensures that at any given time the Index creation task is only processing 1 segment, so the memory footprint per task is fairly constant for its entire duration.
 
-So when defining an OLAP Index you should provide the`avgSizePerPartition,avgNumRowsPerPartition,preferredSegmentSize`If you don’t specify these, we will try to estimate these based on the source storage size and an estimate of avg. row size based on datatypes. But this will be very error prone, so we strongly recommend that the above parameters be set during index creation.
-
-![](/assets/Indexing.png)
-
-In addition during each insert statement\(Indexing Job\) you should set a system parameter:`spark.sparklinedata.spmd.num_partitions_indexed`to indicate how many Index partitions are being inserted into. Again we will try to estimate this from the insert partition clause and the source partitions, but this will assume that the index has the same partitions as the source DataSet. In cases this is not true, you should set this parameter or the Index Segments may not have optimal sizes.
-
-![](/assets/IndexingJob.png)
+So when defining an OLAP Index you should provide the`avgSizePerPartition,preferredSegmentSize`If you don’t specify these, we will try to estimate these based on the source storage size and an estimate of avg. row size based on datatypes. But this will be very error prone, so we strongly recommend that the above parameters be set during index creation.
 
 Finally the`create olap index`is defined as:
 
@@ -166,10 +160,6 @@ create olap index sales_fact_index on sales_fact
       partition by (shipYear, shipMonth)
 ```
 
-Now when we issue the initial indexing job, set the number of partitions to =60=\(assuming there is 5 years worth of data to index\).
-
-```
-set spark.sparklinedata.spmd.num_partitions_indexed=60;
 insert olap index sales_fact_index  of sales_fact;
 ```
 
@@ -188,10 +178,6 @@ insert overwrite olap index sales_fact_index  of sales_fact
 ;
 ```
 
-**Alternate Scenarios/Not Covered Details**
-
-* no partitioning
-* Star Schema
-
+[Related](https://github.com/SparklineData/SNAPDocs/wiki/Quick-Intro-to-getting-data-in-SNAP)
 
 
