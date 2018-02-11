@@ -8,7 +8,6 @@
 - ### User Guide
    - [Creating a SNAP Qube](https://github.com/SparklineData/SNAPDocs/wiki/Guide:Getting-data-into-SNAP)
    - [Ingesting/Indexing data in SNAP](https://github.com/SparklineData/SNAPDocs/wiki/Indexing-Overview)
-   - [Advanced topics]
 # Reference
    * [SNAP File format options](/SparklineData/SNAPDocs/wiki/Ref:-SNAP-File-Format-Options)
 ### Star Schema Commands
