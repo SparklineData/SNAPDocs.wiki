@@ -1,15 +1,11 @@
 Getting the SNAP installer
 
-A. Request the latest installer from a SNAP team member
-
-or
-
-B. Directly download from SparklineData.com website (coming soon)
+http://sparklinedata.com/contact/[Request a POC on your dataset]
 
 
 Installing SNAP
 
-A SNAP installation consists of a directory that is similar to the Spark directory structure.  The most important parts of the installation are the SNAP jar (snap-assembly-<snap-version>-SNAPSHOT.jar) and the SNAP properties file (sparkline.properties).  These will be created by running the SNAP installer (snap_installer.sh)
+A SNAP installation consists of a directory that is similar to the Spark directory structure.  The most important parts of the installation are the SNAP jar (snap-assembly-<snap-version>.jar) and the SNAP properties file (sparkline.properties).  These will be created by running the SNAP installer (snap_installer.sh)
 
 Check the Installing SNAP page to understand
 how SNAP is installed.
@@ -34,9 +30,11 @@ To connect to SNAP Server:
 
  via Beeline: Use this connection string: jdbc:hive2://<hostname>:10000/default;auth=noSasl "a" "";
 
- via JDBC: (comming soon)
- via ODBC: (comming soon)
+ via jdbc:hive2://<hostname>:10000 < Any Auth - Sasl,Kerberos>[JDBC]
 
+ODBC
+https://github.com/SparklineData/SNAPDocs/wiki/Example:ODBC-setup[odbc]
+ 
 
 
 Using  Python:
