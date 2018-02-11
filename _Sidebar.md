@@ -1,4 +1,4 @@
-- ### Introduction  
+# Introduction  
   - [Overview](https://github.com/SparklineData/SNAPDocs/wiki/Product-Overview)
   - [Approaching a SNAP project](https://github.com/SparklineData/SNAPDocs/wiki/Approaching-a-SNAP-project)
   - [FAQ](https://github.com/SparklineData/SNAPDocs/wiki/FAQ:-SNAP)
