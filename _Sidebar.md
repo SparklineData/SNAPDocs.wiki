@@ -1,1 +1,54 @@
-[[include:home]]
+- ### Introduction  
+  - [Overview](https://github.com/SparklineData/SNAPDocs/wiki/Product-Overview)
+  - [Approaching a SNAP project](https://github.com/SparklineData/SNAPDocs/wiki/Approaching-a-SNAP-project)
+  - [FAQ](https://github.com/SparklineData/SNAPDocs/wiki/FAQ:-SNAP)
+- ### Getting Started 
+  - [Overview](https://github.com/SparklineData/SNAPDocs/wiki/Install:Getting-Started)
+  - [Installer](https://github.com/SparklineData/SNAPDocs/wiki/Install:SNAP-installer)
+- ### User Guide
+   - [Creating a SNAP Qube](https://github.com/SparklineData/SNAPDocs/wiki/Guide:Getting-data-into-SNAP)
+   - [Ingesting/Indexing data in SNAP](https://github.com/SparklineData/SNAPDocs/wiki/Indexing-Overview)
+   - [Advanced topics]
+# Reference
+   * [SNAP File format options](/SparklineData/SNAPDocs/wiki/Ref:-SNAP-File-Format-Options)
+### Star Schema Commands
+* [Create Star Schema](/SparklineData/SNAPDocs/wiki/Create-Star-Schema)
+* [Analyze Star Schema](/SparklineData/SNAPDocs/wiki/Analyze-Star-Schema)
+* [Drop Star Schema](/SparklineData/SNAPDocs/wiki/DropStarSchema)
+* [Refresh Star Schema](/SparklineData/SNAPDocs/wiki/RefreshStarSchema)
+### SNAP Index Commands
+* [Create SNAP Index](/SparklineData/SNAPDocs/wiki/CreateSNAPIndex)
+* [Insert SNAP Index](/SparklineData/SNAPDocs/wiki/Insert-SNAP-Index)
+* [Update SNAP Index](/SparklineData/SNAPDocs/wiki/Update-SNAP-Index)
+* [Alter SNAP Index](/SparklineData/SNAPDocs/wiki/Alter-SNAP-Index)
+* [Drop SNAP Index](/SparklineData/SNAPDocs/wiki/Drop-SNAP-Index)
+* [Describe SNAP Index](/SparklineData/SNAPDocs/wiki/Describe-SNAP-Index)
+### SNAP Index Segment Commands
+* [Clear SNAP Segments](/SparklineData/SNAPDocs/wiki/Clear-SNAP-Segments)
+* [Show SNAP Segment Statistics](/SparklineData/SNAPDocs/wiki/Show-SNAP-Segments-Statistics)
+* [Recover SNAP Segments cache state](/SparklineData/SNAPDocs/wiki/RecoverSegmentCacheState)
+### SNAP Model Commands
+* [Export Model](/SparklineData/SNAPDocs/wiki/Export-Model)
+* [Import Model](/SparklineData/SNAPDocs/wiki/ImportModel)
+### Misc Commands
+* [Analyze Table](/SparklineData/SNAPDocs/wiki/Analyze-Table)
+* [SNAP Version](/SparklineData/SNAPDocs/wiki/SNAP-Version)
+* [Invalidate Session Metadata Cache](/SparklineData/SNAPDocs/wiki/Invalidate-Session-Metadata-Cache)
+### Runtime Views
+* [Segment Cache View](/SparklineData/SNAPDocs/wiki/Segment-Cache-View)
+* [SegmentCacheManager View](/SparklineData/SNAPDocs/wiki/SegmentCacheManager-View)
+### Segment Cache
+* [Segment cache report]("/SparklineData/SNAPDocs/wiki/SNAP-segment-cache-report) 
+* [Segment cache metrics](/SparklineData/SNAPDocs/wiki/SNAP-segment-cache-metrics)
+* [Segment columns](/SparklineData/SNAPDocs/wiki/ListSegmentColumnInfos)
+* [Segment cache lifecycle](/SparklineData/SNAPDocs/wiki/Segment-Cache-Lifecycle)
+### Query Cache
+* [Segment Query cache metrics](/SparklineData/SNAPDocs/wiki/Segment-Query-Cache-Metrics)
+* [Segment Query cache](/SparklineData/SNAPDocs/wiki/Segment-query-cache)
+***
+## SNAP Configuration
+* [SNAP Metrics](/SparklineData/SNAPDocs/wiki/SNAP-Metrics)
+* [SNAP Configuration parameters](/SparklineData/SNAPDocs/wiki/SNAP-configuration-parameters)
+* [SNAP with Kerberos/JDBC](/SparklineData/SNAPDocs/wiki/Kerberos-and-jdbc-connections)
+* [Spark Fair Scheduler](/SparklineData/SNAPDocs/wiki/fair-scheduler-xml)
+* [SNAP Jar version](/SparklineData/SNAPDocs/wiki/snap-jar-version)
