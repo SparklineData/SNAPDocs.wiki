@@ -6,9 +6,9 @@
   - [Installer Overview](https://github.com/SparklineData/SNAPDocs/wiki/Install:Getting-Started)
   - [Installer](https://github.com/SparklineData/SNAPDocs/wiki/Install:SNAP-installer)
 - ### User Guide
-   - [Creating a SNAP Qube](https://github.com/SparklineData/SNAPDocs/wiki/Guide:Getting-data-into-SNAP)
+   - [Creating a SNAP Qube on a flattened dataset](https://github.com/SparklineData/SNAPDocs/wiki/Creating-a-SNAP-Qube:-Flattened-dataset)
+   - [Creating a SNAP Qube on a star schema](https://github.com/SparklineData/SNAPDocs/wiki/Example:-Star-Schema-and-SNAP)
    - [Quick Introduction: Ingesting/indexing data into SNAP](https://github.com/SparklineData/SNAPDocs/wiki/Quick-Intro-to-getting-data-in-SNAP)
-   - [Example: Sales dataset](https://github.com/SparklineData/SNAPDocs/wiki/Example:-Indexing-a-sales-dataset)
 # Reference
    * [SNAP File format options](/SparklineData/SNAPDocs/wiki/Ref:-SNAP-File-Format-Options)
 ### Star Schema Commands
