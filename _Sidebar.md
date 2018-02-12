@@ -3,7 +3,7 @@
   - [Approaching a SNAP project](https://github.com/SparklineData/SNAPDocs/wiki/Approaching-a-SNAP-project)
   - [FAQ](https://github.com/SparklineData/SNAPDocs/wiki/FAQ:-SNAP)
 - ### Getting Started 
-  - [Overview](https://github.com/SparklineData/SNAPDocs/wiki/Install:Getting-Started)
+  - [Installer Overview](https://github.com/SparklineData/SNAPDocs/wiki/Install:Getting-Started)
   - [Installer](https://github.com/SparklineData/SNAPDocs/wiki/Install:SNAP-installer)
 - ### User Guide
    - [Creating a SNAP Qube](https://github.com/SparklineData/SNAPDocs/wiki/Guide:Getting-data-into-SNAP)
