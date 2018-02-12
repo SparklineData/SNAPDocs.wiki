@@ -8,6 +8,7 @@
 - ### User Guide
    - [Creating a SNAP Qube on a flattened dataset](https://github.com/SparklineData/SNAPDocs/wiki/Creating-a-SNAP-Qube:-Flattened-dataset)
    - [Creating a SNAP Qube on a star schema](https://github.com/SparklineData/SNAPDocs/wiki/Example:-Star-Schema-and-SNAP)
+   - [Example: Star Schema with SNAP ](https://github.com/SparklineData/SNAPDocs/blob/master/ecommercedataset-example.ipynb)
   
 # Reference
    * [SNAP File format options](/SparklineData/SNAPDocs/wiki/Ref:-SNAP-File-Format-Options)
