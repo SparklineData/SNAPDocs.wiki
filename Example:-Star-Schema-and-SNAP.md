@@ -1,21 +1,6 @@
-# Connecting to SNAP 
-In order to start your project you should have your SNAP environment setup and running ( see SNAP installer ) 
-
-Once SNAP is running, connect to SNAP through beeline or any SQL UI like Squirrel or Notebooks like Jupyter/Zeppelin using 
-
-`jdbc:hive2://<address of the machine where SNAP is running>:PORT`. For various authentication options please refer to ::logging into SNAP.::
-
-Once you are connected you are ready to issue commands to setup a Qube/Index in SNAP.
-
 Setting up a Qube in a 3 step process [ see this [pdf](https://github.com/SparklineData/SNAPDocs/blob/master/Sparkline%20SNAP-2.0%20SNAP%20overview-guide.pdf) for a walkthrough ]
 
-1. Define external tables to the datasets 
-2. Define a star schema
-3. Determine partitioning scheme
-4. Define an OLAP index
-
-## Defining external table to your datasets
-SNAP can work with data in s3, HDFS or any filesystem. We can read any formats that Spark can read such as csv, parquet, Orc, JSON etc. 
+## Defining a SNAP Qube with a star schema
 
 Let us assume your Fact table is orders and data for orders exists in an s3 bucket name s3://data/orders. Typically your facts are partitioned as well and lets us assume it is partitioned by YYYYMM. Let us assume the dataset is in csv format
 
