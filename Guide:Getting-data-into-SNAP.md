@@ -7,7 +7,7 @@ Once SNAP is running, connect to SNAP through beeline or any SQL UI like Squirre
 
 Once you are connected you are ready to issue commands to setup a Qube/Index in SNAP.
 
-Setting up a Qube in a 3 step process
+Setting up a Qube in a 3 step process [ see this [pdf](https://github.com/SparklineData/SNAPDocs/blob/master/Sparkline%20SNAP-2.0%20SNAP%20overview-guide.pdf) for a walkthrough ]
 
 1. Define external tables to the datasets 
 2. Define a star schema
