@@ -3,9 +3,7 @@ In order to start your project you should have your SNAP environment setup and r
 
 Once SNAP is running, connect to SNAP through beeline or any SQL UI like Squirrel or Notebooks like Jupyter/Zeppelin using 
 
-`jdbc:hive2://<address of the machine where SNAP is running:PORT/default;auth=noSasl`
-
-The noSasl option on our default demo installer. For various authentication options please refer to ::logging into SNAP.::
+`jdbc:hive2://<address of the machine where SNAP is running>:PORT`. For various authentication options please refer to ::logging into SNAP.::
 
 Once you are connected you are ready to issue commands to setup a Qube/Index in SNAP.
 
