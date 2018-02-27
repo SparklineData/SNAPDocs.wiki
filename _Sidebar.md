@@ -53,3 +53,7 @@
 * [SNAP with Kerberos/JDBC](/SparklineData/SNAPDocs/wiki/Kerberos-and-jdbc-connections)
 * [Spark Fair Scheduler](/SparklineData/SNAPDocs/wiki/fair-scheduler-xml)
 * [SNAP Jar version](/SparklineData/SNAPDocs/wiki/snap-jar-version)
+
+## Performance
+
+* [SNAP Performance - Things to consider](https://github.com/SparklineData/SNAPDocs/blob/master/SNAP%20Performance.pdf)
