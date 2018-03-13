@@ -1,8 +1,8 @@
 ### This document outlines some of the preliminary work that has to be done before creating QUBES on transaction tables. 
 
-Typically, an ERP or enterprise transaction system stores its data in a highly normalized set of tables. Example: Oracle Applications schemas for finance, POs, Orders etc, SAP business schemas etc. Most companies built a datawarehouse to take data from these transaction systems and create star schemas that are more suited to business analysis. 
+Typically, an ERP or enterprise transaction system stores its data in a highly normalized set of tables. Example: Oracle Applications schemas for finance, POs, Orders etc, SAP business schemas etc. Most companies build a datawarehouse to take data from these transaction systems and create star schema based warehouses that are more suited to business analysis. 
 
-The data warehouse would not only have a more denormalized set of tables, it would also have a cleaner, business centric view of the data. For example, the transaction schema can contain thousands of columns in a fact table but only 200 or so may be relevant for analysis. Further, there may be business logic to treat some transactions in a specific way (business rules that further refine the data ). 
+The data warehouse would not only have a more denormalized set of tables, it would also have a cleaner, business centric view of the data. For example, the transaction schema can contain thousands of columns in a fact table but only 200 or so may be relevant for analysis. Further, there may be business logic to treat some transactions in a specific way (business rules that further refine the data). 
 
 SNAP QUBES are sometimes built on transaction schemas directly. In these cases care must be taken to document all the business rules applied at each step of the SNAP Qube creation process. 
 
