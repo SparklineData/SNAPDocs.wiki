@@ -10,18 +10,15 @@ The following is a template for documenting some of the decisions made when defi
 
 Template for Qube documentation 
 
-1.  Source data. 
-* What original transaction tables are involved? 
+1. Source data. 
 
-    1.  Facts ( Header, Lines etc. ) 
-
-    2.  Dimensions and Lookup tables
-
+    1. Source Facts/Original tables and their formats( csv/orc/parquet)
+    2. Dimension /Lookup Tables ( A list of dimension tables that queries on Sparkline SNAP would touch)
 
 2.  Fact tables
 
-    1.  Are the original fact tables used or is there another table created with filters or other logic to use as the QUBE fact table. 
-    2.  Document all differences between original fact tables and new fact tables?
+    1.  Are the original fact tables used as is, or is there another table created with filters or other logic to use as the QUBE fact table. 
+    2.  Document all differences between original fact tables and new fact tables.
 
         1.  Logic ( Conversion Timestamps to Date, etc, case and conditional logic on fields)
 
@@ -29,7 +26,6 @@ Template for Qube documentation
 
         3.  Partitioning strategy and reasons ( if the partitioning scheme for the QUBE Fact table is different form the source tables)
 
- 
 
 3. Views
 
