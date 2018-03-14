@@ -15,5 +15,5 @@ files of _older_ segments will be removed.
 clear olap index segments snap_index on fact_table;
 
 -- to clear all files
-clear ALL olap index segments snap_index on fact_table
+clear ALL olap index segments snap_index of fact_table
 ```
