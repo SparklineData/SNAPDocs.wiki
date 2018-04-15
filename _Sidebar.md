@@ -12,6 +12,7 @@
   
 # Reference
    * [SNAP File format options](/SparklineData/SNAPDocs/wiki/Ref:-SNAP-File-Format-Options)
+   * [Updateable Indexes](Updateable-Indexes)
 ### Star Schema Commands
 * [Create Star Schema](/SparklineData/SNAPDocs/wiki/Create-Star-Schema)
 * [Analyze Star Schema](/SparklineData/SNAPDocs/wiki/Analyze-Star-Schema)
