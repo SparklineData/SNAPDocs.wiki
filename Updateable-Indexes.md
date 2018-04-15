@@ -1,12 +1,16 @@
-Currently any fact updates require the rebuilding of Cube Segments. We contain the rebuilding by trying to restrict
- it to 'changed' or 'new' partitions. This works ok for data that is partitioned by some time element(day, 
- month,quarter...). But even in this scheme *late arriving* facts or *restated* facts require rebuild of past 
+Currently any fact updates require the rebuilding of Cube Segments. We contain the rebuilding by restricting
+ it to 'changed' or 'new' partitions. 
+
+This works reasonably well in limited scenarios, for example when source data is partitioned by some time element(day, 
+ month,quarter...). Even in this scheme *late arriving* facts or *restated* facts require rebuild of past 
  segments. So currently when you issue an `update olap index` command it could potentially lead to an entire 
- index reconstitution even if only a single fact has been changed in each partition. In case of non partitioned Cubes
- the only option is to rebuild the Cube on every update action.
+ index reconstitution even if only a single fact has been changed in each partition. 
+
+In case of non partitioned Cubes the only option is to rebuild the Cube on every update action. In case of Cubes partitioned
+on other fields we usually have had to rebuild the Cube: every partition that receives new data needs to be rebuild. 
  
 One thing to keep in mind is the breakdown of the cost of indexing:
-- the time it takes to assemble a Fact Row, primarilty this is the cost to join in all contextual tables
+- the time it takes to assemble a Fact Row, primarily this is the cost to join in all contextual tables
 - the  time it takes to build the in memory structures of a Segment
   - during ingestion the dictionaries and columnar structures as constructed
   - the conversion to Spark datatypes to Index storage types can also add a non-trivial overhead
