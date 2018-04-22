@@ -55,6 +55,11 @@
 * [Spark Fair Scheduler](/SparklineData/SNAPDocs/wiki/fair-scheduler-xml)
 * [SNAP Jar version](/SparklineData/SNAPDocs/wiki/snap-jar-version)
 
+## SNAP on Oracle Cloud Infrastructure
+* [SNAP Install on OCI](/SNAP/OCI/Install)
+* [SNAP access OCI ObjectStore](/SNAP/OCI/ObjectStore)
+* [SNAP on Oracle BDC](/SNAP/OCI/OracleBDC)
+
 ## Performance
 
 * [SNAP Performance - Things to consider](https://github.com/SparklineData/SNAPDocs/blob/master/SNAP%20Performance.pdf)
