@@ -56,9 +56,9 @@
 * [SNAP Jar version](/SparklineData/SNAPDocs/wiki/snap-jar-version)
 
 ## SNAP on Oracle Cloud Infrastructure
-* [SNAP Install on OCI](/SNAP/OCI/Install)
-* [SNAP access OCI ObjectStore](/SNAP/OCI/ObjectStore)
-* [SNAP on Oracle BDC](/SNAP/OCI/OracleBDC)
+* [SNAP Install on OCI](SNAP-Install-on-OCI)
+* [SNAP access OCI ObjectStore](SNAP-OCI-ObjectStore)
+* [SNAP on Oracle BDC](SNAP-Oracle-BDC)
 
 ## Performance
 
