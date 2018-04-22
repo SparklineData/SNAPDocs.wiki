@@ -13,3 +13,4 @@
   - edit `hive-site.xml` to remove all tez related entries
 - update hive thrift server ports to an unused port
 - ensure the YARN Queue used has enough resources allocated.
+- start snap by issuing `snap-tool start-oci yarn...`
