@@ -1,4 +1,4 @@
-## Prerequesites
+## Prerequisites
 - You must have a [OCI](https://docs.us-phoenix-1.oraclecloud.com/Content/GSG/Concepts/baremetalintro.htm) account
 - You must have [API access](https://docs.us-phoenix-1.oraclecloud.com/Content/API/Concepts/sdks.htm) from the machine where you are installing SNAP
   - private API key file must be accessible from this machine
