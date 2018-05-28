@@ -49,7 +49,7 @@ SNAP is built on Apache Spark. So all it needs to run is a Spark cluster.
 ## Do I need data in Hadoop to use SNAP?
 While SNAP works well with Hadoop, your data does not need to be in Hadoop for SNAP to work. For example, SNAP works on S3 without HDFS.
 ## Does this run only on AWS or on-premise as well?
-SNAP can be deployed on any cloud or on-premise
+SNAP is available on Oracle Big Data Cloud post our recent acquisition by Oracle.
 ## Serverless options like Athena and Big Query provide high performance - How does SNAP compare?
 Athena and Big Query are efficient if all you need is SQL reporting on flat data. So instead of using Hive or Impala, you can use these if you are willing to move data to their cloud.
 A recent customer benchmark showed SNAP to be 3x faster than Athena for even SQL reporting. However SNAP is more than just SQL reporting and can handle complex query workloads that are not possible with Athena or Big Query included star schema joins, modeling for type 1 changes etc.
