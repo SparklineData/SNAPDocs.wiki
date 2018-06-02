@@ -1,0 +1,1 @@
+[Tuning SNAP Segment Cache](https://github.com/SparklineData/SNAPDocs/blob/master/TuningSegmentServing.pdf)
