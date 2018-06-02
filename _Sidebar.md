@@ -61,5 +61,5 @@
 * [SNAP on Oracle BDC](SNAP-Oracle-BDC)
 
 ## Performance
-
+* [Tuning SNAP Segment Cache](https://github.com/SparklineData/SNAPDocs/blob/master/TuningSegmentServing.pdf)
 * [SNAP Performance - Things to consider](https://github.com/SparklineData/SNAPDocs/blob/master/SNAP%20Performance.pdf)
