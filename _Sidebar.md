@@ -39,7 +39,7 @@
 ### Runtime Views
 * [Segment Cache View](/SparklineData/SNAPDocs/wiki/Segment-Cache-View)
 * [SegmentCacheManager View](/SparklineData/SNAPDocs/wiki/SegmentCacheManager-View)
-* [OLAP Index Design Views](SparklineData/SNAPDocs/wiki/OLAP-Index-Design-Views)
+* [OLAP Index Design Views](/SparklineData/SNAPDocs/wiki/OLAP-Index-Design-Views)
 ### Segment Cache
 * [Segment cache report](/SparklineData/SNAPDocs/wiki/SNAP-segment-cache-report) 
 * [Segment cache metrics](/SparklineData/SNAPDocs/wiki/SNAP-segment-cache-metrics)
