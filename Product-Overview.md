@@ -42,22 +42,21 @@ An OLAP index is physically stored as columnar compressed data of the columns in
 #### Why is it fast?
 SNAP is fast because
 
-It has built-in optimizations for traditional data warehousing use cases such as
+It has built-in optimizations 
 	- Query planning
 	- Query rewrites
 	- Join optimization
 	- Join elimination
 	- Eager aggregations
-	-
+	- Dimension context propagation 
 It uses an in-memory index for fast queries
-SNAP stores its data in a highly compressed columnar format with indexes on dimensions and manages these in memory.
+SNAP stores its data in a highly compressed columnar format with indexes on dimensions.
 
 #### What does it take to deploy SNAP ?
 
 SNAP is built on Apache Spark. It’s different than many products that “Integrate” with Spark. SNAP is embedded within Spark and hence SNAP deployment is Spark Deployment
 
-	- Start a Spark cluster with the SNAP jars and deploy standalone or on YARN
-
+	- Start a Spark cluster on Oracle Big Data Cloud Compute Edition 
 
 #### How is SNAP different from Spark ?
 
