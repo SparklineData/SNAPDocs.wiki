@@ -5,17 +5,17 @@
 ### What problems does SNAP solve?
 
 
-SNAP is a product intended for slice and dice analysis /OLAP style analysis on very large datasets.
+SNAP is a product intended for slice and dice analysis /OLAP style analysis on very large datasets directly on datalakes.
 It can be used as a replacement for traditional OLAP cubes to overcome issues with scale and performance
-SNAP can be an alternative to tools like Hive, Impala as well as Analytic databases like Greenplum, Vertica , Redshift etc.
+SNAP can be an alternative to tools like Hive, Impala as well as Analytic databases like Greenplum, Vertica , Redshift etc when these tools are used as a datamart on BI for interactive queries.
 SNAP can be used as an alternative to building extracts ( Tableau extracts, or custom extracts of data for performance)
 SNAP can be used when you want fast query performance without pre-aggregating the data. 
-SNAP is Spark native. This means all SNAP can be used for any Spark analysis workloads including machine learning. 
+SNAP is Spark native. SNAP can be used for any Spark analysis workloads including machine learning. 
 SNAP works well with Notebook style data analysis using Jupyter, nteract and more combining SQL with Python. 
 
 ## What is not intended for?
 
-SNAP is not an OLTP database and is not intended for transactions.
+SNAP is not an OLTP database and is not intended for transactions. It also not intended as a reporting tool when the need is to run batch SQL producing lots of output which is then analyzed offline. SNAP is designed to work with B.I tools like Oracle Analytics Cloud, Tableau etc.
 
 ## Who uses SNAP?
 
@@ -63,5 +63,5 @@ SNAP is built on Apache Spark. It’s different than many products that “Integ
 
 SNAP is different from Spark even though it shares the run time of Spark.
 
-SNAP uses the concept of in-memory indexes and its own file format and optimizations. When running SNAP all queries submitted to SNAP through the SNAP server is managed and optimized by the SNAP engine.
-SNAP is accessed through the SNAP server which is a thin layer on top of the Spark Thrift server. So any B.I tool that can connect to Spark Thriftserver can connect to SNAP
+SNAP uses the concept of in-memory indexes and its own file format and query optimizations. When running SNAP, all queries submitted to SNAP go through the SNAP thrift server and is managed and optimized by the SNAP engine.
+SNAP is accessed through the SNAP thrift server which is a thin layer on top of the Spark Thrift server. So any B.I tool that can connect to Spark Thriftserver can connect to SNAP
