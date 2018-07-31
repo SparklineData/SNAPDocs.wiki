@@ -17,6 +17,9 @@
 | spark.sparklinedata.use.snapwritercontainer | true | replace dynamiccontainerwriter with snapwritercontainer; for snap generated insert plans sorting of data in the dynamicwriter is not need, as this is done by Repartition/repartitionExpression operators added to the Plan. Only turn this off if you are directly writing to the SNAP Index. |  |
 | spark.sparklinedata.indexing.default.rowbatch.memory | 200mb | If the memory footprint for a rowbatch cannot be inferred, than this value is used. | ByteUnit.MiB |
 |spark.sparklinedata.cache.metadata|false|Enable Caching Metadata at the Session Level. Requires thriftserver restart. Use with caution see [Invalidate Session Metadata Cache](/SparklineData/SNAPDocs/wiki/Invalidate-Session-Metadata-Cache) for details| |
+|spark.sparklinedata.groupingsetrewrite.maxgroupings|3|Maximum Number of Grouping Sets in a Query that will trigger rewrite to Union of Aggregates. | |
+|spark.sparklinedata.groupingsetrewrite.nostats|false|should we rewrite to Union of Aggregates even when we cannot compute operator stats. | |
+|spark.sparklinedata.groupingsetrewrite.size.reduction.ratio|0.5|rewrite to Union of Aggregates only if output size of Union of Aggregates is reduced by this amount relative to estimate non aggregate(Expand Operator) size. | |
 
 
 
