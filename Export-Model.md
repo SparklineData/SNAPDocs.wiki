@@ -2,11 +2,8 @@
 
 ### Grammar
 ```text
-exportModel : EXPORT MODEL opt(COMPONENTS) rep(ident)
-      ON qualifiedId opt(TO stringLit)
-
-qualifiedId : ident opt("." ident)
-
+EXPORT MODEL [ COMPONENTS ] [ starschema | snapindex | stats | all ]
+      ON <fact-table> TO "/path/to/output/directory"
 ```
 
 ### Description
