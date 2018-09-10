@@ -2,8 +2,7 @@
 
 ### Grammar
 ```text
-dropStarSchema : DROP STAR SCHEMA opt(ON) qualifiedId
-qualifiedCol : ident opt("." ident) ~ opt("." ident)
+DROP STAR SCHEMA [ON] <fact-table>
 ```
 
 ### Description
