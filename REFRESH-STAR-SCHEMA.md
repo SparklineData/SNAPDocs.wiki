@@ -2,8 +2,7 @@
 
 ### Grammar
 ```text
-refreshStarSchema : REFRESH STAR SCHEMA opt(ON) qualifiedId
-qualifiedCol : ident opt("." ident) ~ opt("." ident)
+REFRESH STAR SCHEMA [ON] <fact-table>
 ```
 
 ### Description
