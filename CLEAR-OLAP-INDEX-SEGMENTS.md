@@ -1,9 +1,6 @@
 ### Grammar
-```text
-clearOlapIndexSegments :
-    CLEAR opt(ALL) OLAP INDEX SEGMENTS qualifiedId opt(OF |ON) qualifiedId opt(LISTONLY))
-
-qualifiedCol : ident opt("." ident) ~ opt("." ident)
+```sql
+CLEAR [ ALL ] OLAP INDEX SEGMENTS <snap-qube> OF <fact-table> [ LISTONLY ]
 ```
 
 ### Description
