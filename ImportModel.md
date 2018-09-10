@@ -2,11 +2,8 @@
 
 ### Grammar
 ```text
-importModel : IMPORT MODEL opt(COMPONENTS) rep(ident)
-      ON qualifiedId opt(FROM stringLit)
-
-qualifiedId : ident opt("." ident)
-
+IMPORT MODEL [COMPONENTS] [ starschema | stats | snapindex | all ]
+      ON <fact-table> [FROM "/path/to/input/directory"]
 ```
 
 ### Description
