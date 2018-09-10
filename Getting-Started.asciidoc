@@ -2,7 +2,15 @@
 
 A SNAP installation consists of a directory that is similar to the Spark directory structure.  The most important parts of the installation are the SNAP jar (snap-assembly-<snap-version>.jar) and the SNAP properties file (sparkline.properties).  The installation directory is also known as SNAP_HOME
 
-# Standard clients:
+# Starting the SNAP Thriftserver
+
+Use the `snap-tool` command to start and stop SNAP
+
+```bash
+$SNAP_HOME/bin/snap-tool start
+```
+
+# Connecting with Standard clients
 
 ### Using Beeline
 
