@@ -3,40 +3,59 @@ Welcome to the SNAP User Documentation!
 # Introduction  
   - [Overview](https://github.com/SparklineData/SNAPDocs/wiki/Product-Overview)
   - [Approaching a SNAP project](https://github.com/SparklineData/SNAPDocs/wiki/Approaching-a-SNAP-project)
-  - [FAQ](https://github.com/SparklineData/SNAPDocs/wiki/FAQ:-SNAP)
+  - [FAQ](https://github.com/SparklineData/SNAPDocs/wiki/Frequently-Asked-Questions)
 
-# User Guides
+# User Guides and Tutorials
    - [Getting Started and Connecting to SNAP](https://github.com/SparklineData/SNAPDocs/wiki/Getting-Started)
    - [Creating a SNAP Qube on a flattened dataset](https://github.com/SparklineData/SNAPDocs/wiki/Creating-a-SNAP-Qube:-Flattened-dataset)
    - [Creating a SNAP Qube on a star schema](https://github.com/SparklineData/SNAPDocs/wiki/Example:-Star-Schema-and-SNAP)
-   - [Example: Star Schema with SNAP ](https://github.com/SparklineData/SNAPDocs/blob/master/ecommercedataset-example.ipynb)
-  
-# Quick Reference
+   - [eCommerce Notebook with SNAP](https://github.com/SparklineData/SNAPDocs/blob/master/ecommercedataset-example.ipynb)
+   - [Designing SNAP Qubes from Transaction normalized tables](https://github.com/SparklineData/SNAPDocs/wiki/Designing-QUBES---From-Transaction-normalized-tables)
+   - [Optimizing for `count distinct` queries](https://github.com/SparklineData/SNAPDocs/wiki/Fast-queries-on-count-distinct)
+ 
+# SNAP Indexing Guides
+  - [Quick Into to Ingesting Data Into SNAP](https://github.com/SparklineData/SNAPDocs/wiki/Quick-Intro-to-getting-data-in-SNAP)
+  - [Indexing Overview](https://github.com/SparklineData/SNAPDocs/wiki/Indexing-Overview)
+  - [Optimizing the Indexing Process](https://github.com/SparklineData/SNAPDocs/wiki/Indexing-process-tuning)
+  - [Update-able Indexes](https://github.com/SparklineData/SNAPDocs/wiki/Updateable-Indexes)
+  - [Understanding Metric Binning](https://github.com/SparklineData/SNAPDocs/wiki/Understanding-metric-binning)
+  - [Using Double Precision Datatypes](https://github.com/SparklineData/SNAPDocs/wiki/Using-double-precision-datatypes)
+
+# SNAP Segment Cache
+  - [The Segment Cache Lifecycle](https://github.com/SparklineData/SNAPDocs/wiki/Segment-Cache-Lifecycle)
+  - [Segment Cache Views](https://github.com/SparklineData/SNAPDocs/wiki/Segment-Cache-View)
+  - [Segment Query Cache](https://github.com/SparklineData/SNAPDocs/wiki/Segment-query-cache)
+# SQL Reference
+  - [Segment Cache Manager View](https://github.com/SparklineData/SNAPDocs/wiki/SegmentCacheManager-View)
+  - [Tuning the Segment Cache](https://github.com/SparklineData/SNAPDocs/wiki/Tuning-SNAP-Segment-Cache)
 
 ### Star Schema Commands
 * [Create Star Schema](/SparklineData/SNAPDocs/wiki/Create-Star-Schema)
 * [Analyze Star Schema](/SparklineData/SNAPDocs/wiki/Analyze-Star-Schema)
 * [Drop Star Schema](/SparklineData/SNAPDocs/wiki/DropStarSchema)
 * [Refresh Star Schema](/SparklineData/SNAPDocs/wiki/RefreshStarSchema)
+
 ### SNAP Index Commands
-* [Create SNAP Index](/SparklineData/SNAPDocs/wiki/CreateSNAPIndex)
-* [Insert SNAP Index](/SparklineData/SNAPDocs/wiki/Insert-SNAP-Index)
-* [Update SNAP Index](/SparklineData/SNAPDocs/wiki/Update-SNAP-Index)
-* [Alter SNAP Index](/SparklineData/SNAPDocs/wiki/Alter-OLAP-Index)
-* [Drop SNAP Index](/SparklineData/SNAPDocs/wiki/Drop-SNAP-Index)
-* [Describe SNAP Index](/SparklineData/SNAPDocs/wiki/Describe-SNAP-Index)
+* [Create SNAP Index](https://github.com/SparklineData/SNAPDocs/wiki/CREATE-OLAP-INDEX)
+* [Insert SNAP Index](https://github.com/SparklineData/SNAPDocs/wiki/INSERT-OLAP-INDEX)
+* [Update SNAP Index](https://github.com/SparklineData/SNAPDocs/wiki/UPDATE-OLAP-INDEX)
+* [Alter SNAP Index](https://github.com/SparklineData/SNAPDocs/wiki/ALTER-OLAP-INDEX)
+* [Drop SNAP Index](https://github.com/SparklineData/SNAPDocs/wiki/DROP-OLAP-INDEX)
+* [Describe SNAP Index](https://github.com/SparklineData/SNAPDocs/wiki/DESCRIBE-OLAP-INDEX)
 ### SNAP Index Segment Commands
-* [Clear SNAP Segments](/SparklineData/SNAPDocs/wiki/Clear-SNAP-Segments)
-* [Show SNAP Segments](https://github.com/SparklineData/SNAPDocs/wiki/Show-OLAP-Index-Segments)
-* [Recover SNAP Segments cache state](/SparklineData/SNAPDocs/wiki/RecoverSegmentCacheState)
+* [Clear SNAP Segments](https://github.com/SparklineData/SNAPDocs/wiki/CLEAR-OLAP-INDEX-SEGMENTS)
+* [Show SNAP Segments](https://github.com/SparklineData/SNAPDocs/wiki/SHOW-OLAP-INDEX-SEGMENTS)
+* [Recover SNAP Segments cache state](https://github.com/SparklineData/SNAPDocs/wiki/RECOVER-SEGMENT-CACHE-STATE)
+
 ### SNAP Model Commands
-* [Export Model](/SparklineData/SNAPDocs/wiki/Export-Model)
-* [Import Model](/SparklineData/SNAPDocs/wiki/ImportModel)
+* [Export Model](https://github.com/SparklineData/SNAPDocs/wiki/EXPORT-MODEL)
+* [Import Model](https://github.com/SparklineData/SNAPDocs/wiki/IMPORT-MODEL)
 ### Misc Commands
-* [Analyze OLAP Table](https://github.com/SparklineData/SNAPDocs/wiki/Analyze-Olap-Table)
-* [Analyze Star Schema](https://github.com/SparklineData/SNAPDocs/wiki/Analyze-Star-Schema)
-* [SNAP Version](/SparklineData/SNAPDocs/wiki/SNAP-Version)
-* [Invalidate Session Metadata Cache](/SparklineData/SNAPDocs/wiki/Invalidate-Session-Metadata-Cache)
+* [Analyze OLAP Table](https://github.com/SparklineData/SNAPDocs/wiki/ANALYZE-OLAP-TABLE)
+* [Analyze Star Schema](https://github.com/SparklineData/SNAPDocs/wiki/ANALYZE-STAR-SCHEMA)
+* [SNAP VERSION](https://github.com/SparklineData/SNAPDocs/wiki/SNAP-VERSION)
+* [Invalidate Session Metadata Cache](https://github.com/SparklineData/SNAPDocs/wiki/INVALIDATE-SESSION-METADATA-CACHE)
+
 ### Runtime Views
 * [Segment Cache View](/SparklineData/SNAPDocs/wiki/Segment-Cache-View)
 * [SegmentCacheManager View](/SparklineData/SNAPDocs/wiki/SegmentCacheManager-View)
@@ -65,6 +84,5 @@ Welcome to the SNAP User Documentation!
 * [SNAP Performance - Things to consider](https://github.com/SparklineData/SNAPDocs/blob/master/SNAP%20Performance.pdf)
 
 ## Other
-
 * [SNAP File format options](https://github.com/SparklineData/SNAPDocs/wiki/SNAP-File-Format-Options)
 * [Updateable Indexes](https://github.com/SparklineData/SNAPDocs/wiki/Updateable-Indexes)
