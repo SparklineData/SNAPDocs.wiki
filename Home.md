@@ -72,8 +72,6 @@ Welcome to the SNAP User Documentation!
 * [SNAP Metrics](/SparklineData/SNAPDocs/wiki/SNAP-Metrics)
 * [SNAP Configuration parameters](/SparklineData/SNAPDocs/wiki/SNAP-configuration-parameters)
 * [SNAP with Kerberos/JDBC](/SparklineData/SNAPDocs/wiki/Kerberos-and-jdbc-connections)
-* [Spark Fair Scheduler](/SparklineData/SNAPDocs/wiki/fair-scheduler-xml)
-* [SNAP Jar version](https://github.com/SparklineData/SNAPDocs/wiki/Config:snap-jar-version)
 
 ## SNAP on Oracle Cloud Infrastructure (OCI)
 * [SNAP access OCI ObjectStore](https://github.com/SparklineData/SNAPDocs/wiki/SNAP-OCI-ObjectStore)
