@@ -17,14 +17,16 @@ Welcome to the SNAP User Documentation!
   - [Quick Into to Ingesting Data Into SNAP](https://github.com/SparklineData/SNAPDocs/wiki/Quick-Intro-to-getting-data-in-SNAP)
   - [Indexing Overview](https://github.com/SparklineData/SNAPDocs/wiki/Indexing-Overview)
   - [Optimizing the Indexing Process](https://github.com/SparklineData/SNAPDocs/wiki/Indexing-process-tuning)
+  - [Optimizing the SNAP File Format](https://github.com/SparklineData/SNAPDocs/wiki/SNAP-File-Format-Options)
   - [Update-able Indexes](https://github.com/SparklineData/SNAPDocs/wiki/Updateable-Indexes)
   - [Understanding Metric Binning](https://github.com/SparklineData/SNAPDocs/wiki/Understanding-metric-binning)
   - [Using Double Precision Datatypes](https://github.com/SparklineData/SNAPDocs/wiki/Using-double-precision-datatypes)
 
-# SNAP Segment Cache
+# Managing the SNAP Segment Cache
   - [The Segment Cache Lifecycle](https://github.com/SparklineData/SNAPDocs/wiki/Segment-Cache-Lifecycle)
   - [Segment Cache Views](https://github.com/SparklineData/SNAPDocs/wiki/Segment-Cache-View)
   - [Segment Query Cache](https://github.com/SparklineData/SNAPDocs/wiki/Segment-query-cache)
+
 # SQL Reference
   - [Segment Cache Manager View](https://github.com/SparklineData/SNAPDocs/wiki/SegmentCacheManager-View)
   - [Tuning the Segment Cache](https://github.com/SparklineData/SNAPDocs/wiki/Tuning-SNAP-Segment-Cache)
@@ -68,19 +70,15 @@ Welcome to the SNAP User Documentation!
 * [Segment Query cache metrics](/SparklineData/SNAPDocs/wiki/Segment-Query-Cache-Metrics)
 * [Segment Query cache](/SparklineData/SNAPDocs/wiki/Segment-query-cache)
 ***
-## SNAP Configuration
-* [SNAP Metrics](/SparklineData/SNAPDocs/wiki/SNAP-Metrics)
+# SNAP Configuration
 * [SNAP Configuration parameters](/SparklineData/SNAPDocs/wiki/SNAP-configuration-parameters)
+* [SNAP Metrics](/SparklineData/SNAPDocs/wiki/SNAP-Metrics)
 * [SNAP with Kerberos/JDBC](/SparklineData/SNAPDocs/wiki/Kerberos-and-jdbc-connections)
 
-## SNAP on Oracle Cloud Infrastructure (OCI)
+# SNAP on Oracle Cloud Infrastructure (OCI)
 * [SNAP access OCI ObjectStore](https://github.com/SparklineData/SNAPDocs/wiki/SNAP-OCI-ObjectStore)
 * [SNAP on Oracle BDC](https://github.com/SparklineData/SNAPDocs/wiki/SNAP-Oracle-BDC)
 
-## Performance
+# Performance
 * [Tuning SNAP Segment Cache](https://github.com/SparklineData/SNAPDocs/blob/master/TuningSegmentServing.pdf)
 * [SNAP Performance - Things to consider](https://github.com/SparklineData/SNAPDocs/blob/master/SNAP%20Performance.pdf)
-
-## Other
-* [SNAP File format options](https://github.com/SparklineData/SNAPDocs/wiki/SNAP-File-Format-Options)
-* [Updateable Indexes](https://github.com/SparklineData/SNAPDocs/wiki/Updateable-Indexes)
