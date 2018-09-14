@@ -1,1 +1,3 @@
 - [The Jmeter file](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/tpcds/model.jmx)
+  - [Star Schema Scripts](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/starSchema)
+- [Spark Properties](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/tpcds/tpcds.spark.properties)
