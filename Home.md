@@ -7,10 +7,10 @@ Welcome to the SNAP User Documentation!
 
 # User Guides and Tutorials
    - [Getting Started and Connecting to SNAP](https://github.com/SparklineData/SNAPDocs/wiki/Getting-Started)
-   - [Creating a SNAP Qube on a flattened dataset](https://github.com/SparklineData/SNAPDocs/wiki/Creating-a-SNAP-Qube:-Flattened-dataset)
-   - [Creating a SNAP Qube on a star schema](https://github.com/SparklineData/SNAPDocs/wiki/Example:-Star-Schema-and-SNAP)
+   - [Creating a SNAP Cube on a flattened dataset](https://github.com/SparklineData/SNAPDocs/wiki/Creating-a-SNAP-Qube:-Flattened-dataset)
+   - [Creating a SNAP Cube on a star schema](https://github.com/SparklineData/SNAPDocs/wiki/Example:-Star-Schema-and-SNAP)
    - [eCommerce Notebook with SNAP](https://github.com/SparklineData/SNAPDocs/blob/master/ecommercedataset-example.ipynb)
-   - [Designing SNAP Qubes from Transaction normalized tables](https://github.com/SparklineData/SNAPDocs/wiki/Designing-QUBES---From-Transaction-normalized-tables)
+   - [Designing SNAP Cubes from Transaction normalized tables](https://github.com/SparklineData/SNAPDocs/wiki/Designing-QUBES---From-Transaction-normalized-tables)
    - [Optimizing for `count distinct` queries](https://github.com/SparklineData/SNAPDocs/wiki/Fast-queries-on-count-distinct)
  
 # SNAP Indexing Guides
@@ -84,5 +84,5 @@ Welcome to the SNAP User Documentation!
 * [SNAP Performance - Things to consider](https://github.com/SparklineData/SNAPDocs/blob/master/SNAP%20Performance.pdf)
 
 ### TPCDS Benchmark
-* [Benchmark setup information]
+* [Benchmark setup information](https://github.com/SparklineData/SNAPDocs/wiki/TPCDS-Benchmark-setup)
 
