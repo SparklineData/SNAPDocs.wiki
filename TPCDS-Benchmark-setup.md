@@ -1,1 +1,1 @@
-TBD
+- [The Jmeter file](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/tpcds/model.jmx)
