@@ -1,10 +1,10 @@
 - [The Jmeter file](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/tpcds/model.jmx)
   - Star Schema Scripts
-    - [Store Sales](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/starSchema/store_sales.sql)
-    - [Store Retruns](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/starSchema/store_returns.sql)
+    - [Store Sales](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/tpcds/starSchema/store_sales.sql)
+    - [Store Retruns](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/tpcds/starSchema/store_returns.sql)
     - ...
   - OLAP Index Scripts
-    - [Store Sales](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/snapIndex/store_sales.sql)
-    - [Store Retruns](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/snapIndex/store_returns.sql)
+    - [Store Sales](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/tpcds/snapIndex/store_sales.sql)
+    - [Store Retruns](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/tpcds/snapIndex/store_returns.sql)
     - ...
 - [Spark Properties](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/tpcds/tpcds.spark.properties)
