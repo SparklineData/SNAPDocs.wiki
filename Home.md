@@ -84,5 +84,5 @@ Welcome to the SNAP User Documentation!
 * [SNAP Performance - Things to consider](https://github.com/SparklineData/SNAPDocs/blob/master/SNAP%20Performance.pdf)
 
 ### TPCDS Benchmark
-* [Benchmark setup information](https://github.com/SparklineData/SNAPDocs/wiki/TPCDS-Benchmark-setup)
+* [Benchmark scripts](https://github.com/SparklineData/SNAPDocs/wiki/TPCDS-Benchmark-setup)
 
