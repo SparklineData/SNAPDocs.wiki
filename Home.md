@@ -9,7 +9,7 @@ Welcome to the SNAP User Documentation!
    - [Getting Started and Connecting to SNAP](https://github.com/SparklineData/SNAPDocs/wiki/Getting-Started)
    - [Creating a SNAP Cube on a flattened dataset](https://github.com/SparklineData/SNAPDocs/wiki/Creating-a-SNAP-Qube:-Flattened-dataset)
    - [Creating a SNAP Cube on a star schema](https://github.com/SparklineData/SNAPDocs/wiki/Example:-Star-Schema-and-SNAP)
-   - [eCommerce Notebook with SNAP](https://github.com/SparklineData/SNAPDocs/blob/master/ecommercedataset-example.ipynb)
+   - [Sample end to end Notebook with SNAP](https://github.com/SparklineData/SNAPDocs/blob/master/ecommercedataset-example.ipynb)
    - [Designing SNAP Cubes from Transaction normalized tables](https://github.com/SparklineData/SNAPDocs/wiki/Designing-QUBES---From-Transaction-normalized-tables)
    - [Optimizing for `count distinct` queries](https://github.com/SparklineData/SNAPDocs/wiki/Fast-queries-on-count-distinct)
  
