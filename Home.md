@@ -34,7 +34,7 @@ Welcome to the SNAP User Documentation!
 ### Star Schema Commands
 * [Create Star Schema](/SparklineData/SNAPDocs/wiki/Create-Star-Schema)
 * [Analyze Star Schema](/SparklineData/SNAPDocs/wiki/Analyze-Star-Schema)
-* [Drop Star Schema](/SparklineData/SNAPDocs/wiki/DropStarSchema)
+* [Drop Star Schema](https://github.com/SparklineData/SNAPDocs/wiki/DROP-STAR-SCHEMA)
 * [Refresh Star Schema](https://github.com/SparklineData/SNAPDocs/wiki/REFRESH-STAR-SCHEMA)
 
 ### SNAP Index Commands
