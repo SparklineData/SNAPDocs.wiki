@@ -63,7 +63,6 @@ Welcome to the SNAP User Documentation!
 * [SegmentCacheManager View](/SparklineData/SNAPDocs/wiki/SegmentCacheManager-View)
 * [OLAP Index Design Views](/SparklineData/SNAPDocs/wiki/OLAP-Index-Design-Views)
 ### Segment Cache
-* [Segment cache report](https://github.com/SparklineData/SNAPDocs/wiki/Ref:SNAP-segment-cache-report) 
 * [Segment cache metrics](/SparklineData/SNAPDocs/wiki/SNAP-segment-cache-metrics)
 * [Segment cache lifecycle](/SparklineData/SNAPDocs/wiki/Segment-Cache-Lifecycle)
 ### Query Cache
