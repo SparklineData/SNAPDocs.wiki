@@ -1,3 +1,4 @@
+- [Setup AWS instances](https://github.com/SparklineData/SNAPDocs/wiki/AWS-cluster-setup-for-TCPDS-scale-testing)
 - [The Jmeter file](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/tpcds/model.jmx)
   - Star Schema Scripts
     - [Store Sales](https://raw.githubusercontent.com/wiki/SparklineData/SNAPDocs/tpcds/starSchema/store_sales.sql)
