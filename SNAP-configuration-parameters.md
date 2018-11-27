@@ -20,6 +20,7 @@
 |groupingsetrewrite.maxgroupings|3|Maximum Number of Grouping Sets in a Query that will trigger rewrite to Union of Aggregates. | |
 |groupingsetrewrite.nostats|false|should we rewrite to Union of Aggregates even when we cannot compute operator stats. | |
 |groupingsetrewrite.size.reduction.ratio|0.5|rewrite to Union of Aggregates only if output size of Union of Aggregates is reduced by this amount relative to estimate non aggregate(Expand Operator) size. | |
-
+| spark.sparklinedata.startup.script | None | SQL Script to run before staring ThriftServer Listener. This is an unsupported feature, please check with SNAP team before using. | |
+| spark.sparklinedata.startup.script.exec.delay | 2 secs | Number of seconds to wait(to allow for cluster executors to register) before running the startup script. | |
 
 
