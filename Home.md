@@ -73,6 +73,7 @@ Welcome to the SNAP User Documentation!
 * [SNAP Configuration parameters](/SparklineData/SNAPDocs/wiki/SNAP-configuration-parameters)
 * [SNAP Metrics](/SparklineData/SNAPDocs/wiki/SNAP-Metrics)
 * [SNAP with Kerberos/JDBC](/SparklineData/SNAPDocs/wiki/Kerberos-and-jdbc-connections)
+* [SNAP Thriftserver Startup Script](/SparklineData/SNAPDocs/wiki/SNAP-ThriftServer-Startup-Script)
 
 # SNAP on Oracle Cloud Infrastructure (OCI)
 * [SNAP access OCI ObjectStore](https://github.com/SparklineData/SNAPDocs/wiki/SNAP-OCI-ObjectStore)
