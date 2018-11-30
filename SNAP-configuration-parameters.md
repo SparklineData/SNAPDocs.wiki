@@ -22,5 +22,6 @@
 |groupingsetrewrite.size.reduction.ratio|0.5|rewrite to Union of Aggregates only if output size of Union of Aggregates is reduced by this amount relative to estimate non aggregate(Expand Operator) size. | |
 | spark.sparklinedata.startup.script | None | SQL Script to run before staring ThriftServer Listener. This is an unsupported feature, please check with SNAP team before using. | |
 | spark.sparklinedata.startup.script.exec.delay | 2 secs | Number of seconds to wait(to allow for cluster executors to register) before running the startup script. | |
+| spark.sparklinedata.enable.custom.filecommit.protocol | false | If true, we use SNAP classes for FileCommit protocol during SNAP Indexing. This should not be turned off at a session level; only works when all concurrent sessions set this flag to true | |
 
 
