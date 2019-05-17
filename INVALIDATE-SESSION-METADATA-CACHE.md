@@ -10,9 +10,19 @@ The setting `spark.sparklinedata.cache.metadata` can be used to turn on Session 
     - any table DDLs
     - any DDLs issued on other thriftservers/spark contexts that change table metadata
 
-This command is the tool available to the user to the clear any cached metadata and have Sessions reload the current metadata from the metastore. To issue, run
+
+This command is the tool available to the user to the clear any cached metadata and have Sessions reload the current metadata from the metastore. 
+
+To issue, run
 ```
 invalidate session metadata cache
 ```
 
+Rather than clearing the whole cache, the user can also use the following command to clear the cache of individual tables. For clearing a cache of given table, use
+```
+invalidate session metadata cache  <table name>
+```
+
 **This will invalidate caches in all sessions, not just the issuing session.**
+
+**The cache invalidation is triggered lazily, hence only when there is a need for metadata of the table, the underlying calls are made to fetch the relevant metadata**
