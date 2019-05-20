@@ -23,6 +23,13 @@ Rather than clearing the whole cache, the user can also use the following comman
 invalidate session metadata cache  <table name>
 ```
 
-**This will invalidate caches in all sessions, not just the issuing session.**
+Every session keeps track of the last time the session metadata is refreshed. Before every metadata call of a session, the invalidation logic works in the following way
+
+1) First the global invalidation flag is checked to see if there are any invalidations triggered after the last session refresh time, and all the session caches are cleared if any invalidations occured.
+
+2) Second, we find out if there are any specific tables invalidated after the session last refresh timestamp and if found, the caches of these specific tables are cleared. 
+
+
+**Please note that, the invalidation tracking is global level and hence all these commands invalidate caches in all sessions, not just the issuing session.**
 
 **The cache invalidation is triggered lazily, hence only when there is a need for metadata of the table, the underlying calls are made to fetch the relevant metadata**
