@@ -1,6 +1,9 @@
 
 # **Plan cache Overview:**
-The goal of plan caching is to fasten up the execution of the same query in a subsequent execution by caching the execution plan and thus eliminating the compilation/optimization time.
+The goal of plan caching is to fasten up the execution of the same query in a subsequent execution by caching the execution plan and thus eliminating the compilation/optimization time. This is a shared cached, used by all the sessions.
+
+## **Cache invalidation**
+This cache can be invalidated by running the command `invalidate plan cache`. This clears all the queries across all the tables. The clearing of queries belonging to specific tables is planned in future.
 
 
 ## **Identifying the Filters in the optimized plan:** 
