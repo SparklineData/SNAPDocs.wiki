@@ -1,3 +1,4 @@
+### Note:This feature is in progress and not available in SNAP yet.
 
 # **Plan cache Overview:**
 The goal of plan caching is to fasten up the execution of the same query in a subsequent execution by caching the execution plan and thus eliminating the compilation/optimization time. This is a shared cached, used by all the sessions.
